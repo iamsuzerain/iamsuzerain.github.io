@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:42:02Z",
+  "generatedAt": "2026-11-29T15:43:10Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,15 +45,15 @@
   },
   "headline": {
     "settlement": {
-      "n": 926,
-      "wins": 827,
+      "n": 927,
+      "wins": 828,
       "pushes": 0,
-      "hitRate": 0.8931,
-      "volume": 5404827.65,
-      "realizedPnl": 131425.25,
+      "hitRate": 0.8932,
+      "volume": 5417950.13,
+      "realizedPnl": 131798.26,
       "roi": 0.0243,
-      "brier": 0.0432,
-      "avgImplied": 0.8701,
+      "brier": 0.0431,
+      "avgImplied": 0.8702,
       "edge": 0.023,
       "calibrationError": 0.0301
     },
@@ -63,7 +63,7 @@
       "pushes": 10,
       "hitRate": 0.6667,
       "volume": 1922742.2,
-      "realizedPnl": -29524.24,
+      "realizedPnl": -29608.94,
       "roi": -0.0154
     }
   },
@@ -91,10 +91,10 @@
         "wins": 0,
         "pushes": 0,
         "winRate": 0.0,
-        "avgImplied": 0.1318,
-        "volume": 13447.41,
-        "realizedPnl": -13447.41,
-        "grossPnl": 13447.41,
+        "avgImplied": 0.1309,
+        "volume": 13314.6,
+        "realizedPnl": -13314.6,
+        "grossPnl": 13314.6,
         "winRateByVolume": 0.0,
         "wilsonLo": 0.0,
         "wilsonHi": 0.2775
@@ -222,16 +222,16 @@
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 297,
-        "wins": 295,
+        "n": 298,
+        "wins": 296,
         "pushes": 0,
         "winRate": 0.9933,
         "avgImplied": 0.9714,
-        "volume": 2384880.1,
-        "realizedPnl": 64523.08,
-        "grossPnl": 66898.24,
+        "volume": 2398135.39,
+        "realizedPnl": 64763.28,
+        "grossPnl": 67138.44,
         "winRateByVolume": 0.9995,
-        "wilsonLo": 0.9758,
+        "wilsonLo": 0.9759,
         "wilsonHi": 0.9982
       },
       {
@@ -365,8 +365,8 @@
         "winRate": 0.7742,
         "avgImplied": 0.7592,
         "volume": 129167.74,
-        "realizedPnl": -1634.45,
-        "grossPnl": 18388.59,
+        "realizedPnl": -1671.82,
+        "grossPnl": 18351.22,
         "winRateByVolume": 0.6734,
         "wilsonLo": 0.6019,
         "wilsonHi": 0.8861
@@ -410,8 +410,8 @@
         "winRate": 0.7848,
         "avgImplied": 0.9679,
         "volume": 650543.94,
-        "realizedPnl": -13446.44,
-        "grossPnl": 31151.86,
+        "realizedPnl": -13493.77,
+        "grossPnl": 31104.53,
         "winRateByVolume": 0.8497,
         "wilsonLo": 0.6821,
         "wilsonHi": 0.8611
@@ -651,55 +651,55 @@
     "politics": {
       "combined": {
         "n": 333,
-        "volume": 1933394.17,
+        "volume": 1933261.36,
         "realizedPnl": 55101.03,
         "roi": 0.0285,
         "hitRate": 0.8354,
         "avgImplied": 0.8373,
-        "edge": -0.002,
-        "top1Share": 0.0475
+        "edge": -0.0019,
+        "top1Share": 0.0476
       },
       "settlement": {
-        "n": 238,
-        "volume": 1560547.88,
-        "realizedPnl": 61767.66,
-        "roi": 0.0396,
-        "hitRate": 0.9118,
-        "avgImplied": 0.8812,
-        "edge": 0.0306,
-        "top1Share": 0.0651
+        "n": 237,
+        "volume": 1552786.33,
+        "realizedPnl": 61806.79,
+        "roi": 0.0398,
+        "hitRate": 0.9114,
+        "avgImplied": 0.8807,
+        "edge": 0.0307,
+        "top1Share": 0.0653
       },
       "exit": {
-        "n": 95,
-        "volume": 372846.29,
-        "realizedPnl": -6666.63,
-        "roi": -0.0179,
-        "hitRate": 0.6333,
-        "avgImplied": 0.7274,
-        "edge": -0.0941,
-        "top1Share": 0.1316
+        "n": 96,
+        "volume": 380475.03,
+        "realizedPnl": -6705.76,
+        "roi": -0.0176,
+        "hitRate": 0.6374,
+        "avgImplied": 0.7301,
+        "edge": -0.0928,
+        "top1Share": 0.1318
       }
     },
     "sports": {
       "combined": {
-        "n": 393,
-        "volume": 1193611.03,
-        "realizedPnl": -592.88,
-        "roi": -0.0005,
-        "hitRate": 0.824,
-        "avgImplied": 0.8282,
-        "edge": -0.0042,
-        "top1Share": 0.1062
+        "n": 394,
+        "volume": 1206866.32,
+        "realizedPnl": -352.68,
+        "roi": -0.0003,
+        "hitRate": 0.8244,
+        "avgImplied": 0.8286,
+        "edge": -0.0041,
+        "top1Share": 0.1059
       },
       "settlement": {
-        "n": 329,
-        "volume": 988677.29,
-        "realizedPnl": 15709.38,
+        "n": 330,
+        "volume": 1001932.58,
+        "realizedPnl": 15949.58,
         "roi": 0.0159,
-        "hitRate": 0.8784,
-        "avgImplied": 0.8485,
-        "edge": 0.03,
-        "top1Share": 0.0542
+        "hitRate": 0.8788,
+        "avgImplied": 0.8489,
+        "edge": 0.0299,
+        "top1Share": 0.0539
       },
       "exit": {
         "n": 64,
@@ -746,53 +746,53 @@
     }
   },
   "openBook": {
-    "n": 71,
-    "cost": 70502.09,
-    "mark": 69115.92,
-    "unrealized": -1386.17
+    "n": 72,
+    "cost": 73134.09,
+    "mark": 72320.02,
+    "unrealized": -814.07
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1079.24,
-      "unrealized": -509.25
+      "mark": 1088.35,
+      "unrealized": -500.14
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2398.75,
-      "unrealized": 98.75
+      "mark": 2343.75,
+      "unrealized": 43.75
     },
     "equities": {
       "n": 1,
       "cost": 30.56,
-      "mark": 31.22,
-      "unrealized": 0.66
+      "mark": 31.38,
+      "unrealized": 0.82
     },
     "geopolitics": {
       "n": 51,
       "cost": 53740.85,
-      "mark": 53698.84,
-      "unrealized": -42.01
+      "mark": 53953.8,
+      "unrealized": 212.95
     },
     "macro": {
       "n": 1,
       "cost": 3932.02,
-      "mark": 3942.85,
-      "unrealized": 10.83
+      "mark": 3946.8,
+      "unrealized": 14.78
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 2595.8,
-      "unrealized": -1114.13
+      "mark": 2845.76,
+      "unrealized": -864.17
     },
     "sports": {
-      "n": 4,
-      "cost": 4784.99,
-      "mark": 4903.02,
-      "unrealized": 118.02
+      "n": 5,
+      "cost": 7416.99,
+      "mark": 7643.98,
+      "unrealized": 226.98
     },
     "tech": {
       "n": 1,
@@ -862,6 +862,7 @@
     "0xc9763b782d68da2d9adfccfe232a90599edea130dd45f00f67b615a164393293": "geopolitics",
     "0xca3f48e98cf593bd114bdfa95cc5209a7c67387e46c024a5b525cb9568bcd855": "geopolitics",
     "0xcb6397a53e4145bc422a9b8592573494e8ec431fc1aef16c025f4f5f0a487b5c": "geopolitics",
+    "0xcb9c2e0c83ff1f14f9fb9a21195008c37a46dad712a5b61ea370a8a64d605c76": "sports",
     "0xcc54954303106a78a8c6abdea3f16bae3a271a4b2f7ac8fae2cc3337b3fbe203": "commodities",
     "0xcd050c1af02067e33e03861ff6f67c1c85def8bf4bd196256e6d2b178509533b": "geopolitics",
     "0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b": "geopolitics",
@@ -877,7 +878,7 @@
     "hedged": {
       "markets": 7,
       "records": 17,
-      "realizedPnl": 5684.3
+      "realizedPnl": 5636.19
     },
     "conversions": {
       "rows": 58,
@@ -885,7 +886,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 649,
+      "events": 650,
       "offBy": 2,
       "netGap": -453.21
     },
@@ -1757,7 +1758,7 @@
     ["geopolitics","2026-08-06","s",47.55,2.45,1,0.951,"Israel x Iran ceasefire continues through August 3?","Yes","Israel x Iran ceasefire continues through...?"],
     ["politics","2026-08-06","s",79.46,0.64,1,0.9921,"Will Abdul El-Sayed win Kent County in the Michigan Senate Democratic primary?","Yes","Michigan Democratic Senate Primary: Kent County (Grand Rapids) Winner"],
     ["politics","2026-08-06","s",289.91,10.09,1,0.9664,"Will Haley Stevens win Kent County in the Michigan Senate Democratic primary?","No","Michigan Democratic Senate Primary: Kent County (Grand Rapids) Winner"],
-    ["politics","2026-08-06","e",7700.0,71.43,1,0.77,"Will the Republican Party hold 47 or fewer Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
+    ["politics","2026-08-06","e",7700.0,34.06,1,0.77,"Will the Republican Party hold 47 or fewer Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
     ["geopolitics","2026-08-07","e",1902.28,313.71,1,0.7383,"Will Lebanon recognize Israel by December 31?","No","Which countries will recognize Israel by December 31?"],
     ["geopolitics","2026-08-07","s",68679.38,569.99,1,0.9918,"Israel x Iran ceasefire continues through August 4?","Yes","Israel x Iran ceasefire continues through...?"],
     ["geopolitics","2026-08-09","e",24606.71,836.73,1,0.6953,"US x Iran Effective Ceasefire by July 31?","Yes","US x Iran Effective Ceasefire by...? (2 week pause)"],
@@ -1977,8 +1978,8 @@
     ["sports","2026-10-10","s",4958.49,50.78,1,0.9899,"3Q Spread: Missouri (-3.5)","Missouri","Texas A&M vs. Missouri"],
     ["sports","2026-10-10","s",2334.61,65.39,1,0.9728,"Ohio State Team Total: O/U 23.5","Over","Maryland vs. Ohio State"],
     ["sports","2026-10-10","s",3233.01,99.99,1,0.97,"Iowa vs. Washington","Iowa",null],
-    ["politics","2026-10-11","s",7628.74,93.68,1,0.9909,"Will the Republican Party hold 57 or more Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
-    ["politics","2026-10-11","e",14220.4,266.7,1,0.975,"Will the Republican Party hold exactly 56 Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
+    ["politics","2026-10-11","e",7628.74,45.57,1,0.9909,"Will the Republican Party hold 57 or more Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
+    ["politics","2026-10-11","e",14220.4,219.37,1,0.975,"Will the Republican Party hold exactly 56 Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-10-11","e",1054.3,94.5,1,0.1101,"Will the Republican Party hold exactly 52 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-10-11","e",313.25,139.28,1,0.0309,"Will the Republican Party hold exactly 54 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
     ["sports","2026-10-11","s",3303.0,30.0,1,0.991,"USC vs. Penn State","USC",null],
@@ -2143,7 +2144,7 @@
     ["politics","2026-11-04","s",1918.0,-1918.0,0,0.1316,"Will the Republican Party hold exactly 48 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-11-04","s",1948.24,-1948.24,0,0.1337,"Will the Republican Party hold exactly 49 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-11-04","s",1887.54,-1887.54,0,0.1295,"Will the Republican Party hold exactly 50 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
-    ["politics","2026-11-04","s",1645.43,-1645.43,0,0.1129,"Will the Republican Party hold exactly 51 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
+    ["politics","2026-11-04","s",1512.62,-1512.62,0,0.1038,"Will the Republican Party hold exactly 51 Senate seats after the 2026 midterm elections?","Yes","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-11-05","s",941.57,52.49,1,0.9472,"Will the Republican Party win the CA-48 House seat?","No","CA-48 House Election Winner"],
     ["politics","2026-11-05","s",4712.57,448.71,1,0.9131,"Will the Democratic Party win the CA-48 House seat?","Yes","CA-48 House Election Winner"],
     ["politics","2026-11-05","s",265.17,13.4,1,0.9519,"Will the Democratic Party win the CA-47 House seat?","Yes","CA-47 House Election Winner"],
@@ -2196,6 +2197,7 @@
     ["politics","2026-11-24","e",18599.69,871.07,1,0.8072,"Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?","Yes","Next Prime Minister of Spain?"],
     ["sports","2026-11-24","s",68.85,186.15,1,0.27,"Bengals vs. Commanders","Commanders",null],
     ["geopolitics","2026-11-27","e",50723.26,-1467.1,0,0.8225,"Will the U.S. invade Iran before 2027?","No",null],
-    ["sports","2026-11-28","s",129.39,0.91,1,0.993,"Lakers vs. Spurs","Spurs",null]
+    ["sports","2026-11-28","s",129.39,0.91,1,0.993,"Lakers vs. Spurs","Spurs",null],
+    ["sports","2026-11-29","s",13255.29,240.2,1,0.9822,"USC vs. UCLA","USC",null]
   ]
 }
