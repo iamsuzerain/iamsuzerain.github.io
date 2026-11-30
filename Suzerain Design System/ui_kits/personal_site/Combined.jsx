@@ -272,6 +272,12 @@ function cmbTransferMarks(series, transfers, paired) {
 // move whose IBKR leg falls just off the left edge still reads as a move. A leg
 // under the $5k floor never reaches the flows file, so its polymarket side
 // would read as outside money; none has so far.
+//
+// A withdrawal that was split at the bank carries `outside`: the part that went
+// to bills instead of on to IBKR. Only the rest opens a balance, so that part is
+// never shown in flight and reads as having left the book on the withdrawal
+// date. 2026-11-20's $100k sent $98.8k on and kept $1.2k. `amount` stays the
+// wallet figure, which is what the polymarket level and P&L move by.
 const CMB_FLOW_PAIR_DAYS = 10;
 const CMB_FLOW_PAIR_TOL = 0.25;
 
@@ -288,7 +294,10 @@ function cmbPairFlows(flows, transfers) {
     const day = cmbEpochDay(t.date);
     // The ledger is raw-dated: a withdrawal leaves the restated level feed the
     // day before (see pmCapitalAt), a deposit lands on the ledger date.
-    if (t.amount < 0) moves.push({ to: 'ibkr', day: day - 1, amount: -t.amount, t });
+    if (t.amount < 0) {
+      const onward = -t.amount - Math.max(0, t.outside || 0);
+      if (onward > 0) moves.push({ to: 'ibkr', day: day - 1, amount: onward, t });
+    }
     else arrivals.push({ to: 'pm', day, amount: t.amount, t });
   }
   for (const f of (flows || [])) {
