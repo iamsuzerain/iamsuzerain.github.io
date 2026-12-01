@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:29:41Z",
+  "generatedAt": "2026-12-01T05:04:32Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,17 +45,17 @@
   },
   "headline": {
     "settlement": {
-      "n": 931,
-      "wins": 831,
+      "n": 934,
+      "wins": 834,
       "pushes": 0,
-      "hitRate": 0.8926,
-      "volume": 5446552.45,
-      "realizedPnl": 130113.66,
+      "hitRate": 0.8929,
+      "volume": 5450543.6,
+      "realizedPnl": 130139.1,
       "roi": 0.0239,
-      "brier": 0.0439,
-      "avgImplied": 0.8707,
-      "edge": 0.0219,
-      "calibrationError": 0.029
+      "brier": 0.0438,
+      "avgImplied": 0.8709,
+      "edge": 0.022,
+      "calibrationError": 0.0291
     },
     "exit": {
       "n": 357,
@@ -192,32 +192,32 @@
       {
         "lo": 0.8,
         "hi": 0.9,
-        "n": 81,
-        "wins": 71,
+        "n": 82,
+        "wins": 72,
         "pushes": 0,
-        "winRate": 0.8765,
-        "avgImplied": 0.8574,
-        "volume": 278130.59,
-        "realizedPnl": -57336.61,
-        "grossPnl": 115213.95,
+        "winRate": 0.878,
+        "avgImplied": 0.8578,
+        "volume": 278158.18,
+        "realizedPnl": -57333.2,
+        "grossPnl": 115217.36,
         "winRateByVolume": 0.6898,
-        "wilsonLo": 0.7874,
-        "wilsonHi": 0.9315
+        "wilsonLo": 0.7899,
+        "wilsonHi": 0.9324
       },
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 172,
-        "wins": 165,
+        "n": 173,
+        "wins": 166,
         "pushes": 0,
-        "winRate": 0.9593,
+        "winRate": 0.9595,
         "avgImplied": 0.9274,
-        "volume": 839963.0,
-        "realizedPnl": 20995.84,
-        "grossPnl": 97400.74,
+        "volume": 839993.67,
+        "realizedPnl": 20998.03,
+        "grossPnl": 97402.93,
         "winRateByVolume": 0.9545,
-        "wilsonLo": 0.9184,
-        "wilsonHi": 0.9801
+        "wilsonLo": 0.9188,
+        "wilsonHi": 0.9803
       },
       {
         "lo": 0.95,
@@ -237,16 +237,16 @@
       {
         "lo": 0.99,
         "hi": 1.0,
-        "n": 230,
-        "wins": 229,
+        "n": 231,
+        "wins": 230,
         "pushes": 0,
         "winRate": 0.9957,
         "avgImplied": 0.995,
-        "volume": 1627334.97,
-        "realizedPnl": 7266.99,
-        "grossPnl": 7549.57,
+        "volume": 1631267.86,
+        "realizedPnl": 7286.83,
+        "grossPnl": 7569.41,
         "winRateByVolume": 0.9999,
-        "wilsonLo": 0.9758,
+        "wilsonLo": 0.9759,
         "wilsonHi": 0.9992
       }
     ],
@@ -532,24 +532,24 @@
     },
     "equities": {
       "combined": {
-        "n": 74,
-        "volume": 137752.65,
-        "realizedPnl": 1758.44,
+        "n": 75,
+        "volume": 137783.32,
+        "realizedPnl": 1760.63,
         "roi": 0.0128,
-        "hitRate": 0.9189,
-        "avgImplied": 0.8934,
-        "edge": 0.0255,
-        "top1Share": 0.2554
+        "hitRate": 0.92,
+        "avgImplied": 0.8939,
+        "edge": 0.0261,
+        "top1Share": 0.2552
       },
       "settlement": {
-        "n": 51,
-        "volume": 129676.56,
-        "realizedPnl": 1643.91,
+        "n": 52,
+        "volume": 129707.23,
+        "realizedPnl": 1646.1,
         "roi": 0.0127,
-        "hitRate": 0.9216,
-        "avgImplied": 0.9057,
-        "edge": 0.0159,
-        "top1Share": 0.3051
+        "hitRate": 0.9231,
+        "avgImplied": 0.9062,
+        "edge": 0.0169,
+        "top1Share": 0.3049
       },
       "exit": {
         "n": 23,
@@ -596,24 +596,24 @@
     },
     "macro": {
       "combined": {
-        "n": 39,
-        "volume": 528040.31,
-        "realizedPnl": 72657.99,
-        "roi": 0.1376,
-        "hitRate": 0.6154,
-        "avgImplied": 0.6699,
-        "edge": -0.0545,
-        "top1Share": 0.7176
+        "n": 40,
+        "volume": 531973.2,
+        "realizedPnl": 72677.83,
+        "roi": 0.1366,
+        "hitRate": 0.625,
+        "avgImplied": 0.678,
+        "edge": -0.053,
+        "top1Share": 0.7175
       },
       "settlement": {
-        "n": 21,
-        "volume": 257407.88,
-        "realizedPnl": 74828.11,
-        "roi": 0.2907,
-        "hitRate": 0.6667,
-        "avgImplied": 0.6594,
-        "edge": 0.0072,
-        "top1Share": 0.7412
+        "n": 22,
+        "volume": 261340.77,
+        "realizedPnl": 74847.95,
+        "roi": 0.2864,
+        "hitRate": 0.6818,
+        "avgImplied": 0.6747,
+        "edge": 0.0071,
+        "top1Share": 0.7411
       },
       "exit": {
         "n": 18,
@@ -682,23 +682,23 @@
     },
     "sports": {
       "combined": {
-        "n": 394,
-        "volume": 1206866.32,
-        "realizedPnl": -352.68,
+        "n": 395,
+        "volume": 1206893.91,
+        "realizedPnl": -349.27,
         "roi": -0.0003,
-        "hitRate": 0.8244,
-        "avgImplied": 0.8286,
-        "edge": -0.0041,
+        "hitRate": 0.8249,
+        "avgImplied": 0.8287,
+        "edge": -0.0038,
         "top1Share": 0.1059
       },
       "settlement": {
-        "n": 330,
-        "volume": 1001932.58,
-        "realizedPnl": 15949.58,
+        "n": 331,
+        "volume": 1001960.17,
+        "realizedPnl": 15952.99,
         "roi": 0.0159,
-        "hitRate": 0.8788,
-        "avgImplied": 0.8489,
-        "edge": 0.0299,
+        "hitRate": 0.8792,
+        "avgImplied": 0.849,
+        "edge": 0.0302,
         "top1Share": 0.0539
       },
       "exit": {
@@ -746,53 +746,41 @@
     }
   },
   "openBook": {
-    "n": 71,
-    "cost": 71521.96,
-    "mark": 72492.48,
-    "unrealized": 970.51
+    "n": 69,
+    "cost": 67559.38,
+    "mark": 68481.79,
+    "unrealized": 922.4
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1091.39,
-      "unrealized": -497.1
+      "mark": 1138.55,
+      "unrealized": -449.95
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2350.0,
-      "unrealized": 50.0
-    },
-    "equities": {
-      "n": 1,
-      "cost": 30.56,
-      "mark": 32.14,
-      "unrealized": 1.58
+      "mark": 2325.0,
+      "unrealized": 25.0
     },
     "geopolitics": {
       "n": 50,
       "cost": 52128.72,
-      "mark": 54011.89,
-      "unrealized": 1883.17
-    },
-    "macro": {
-      "n": 1,
-      "cost": 3932.02,
-      "mark": 3948.78,
-      "unrealized": 16.76
+      "mark": 53966.32,
+      "unrealized": 1837.6
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 2980.1,
-      "unrealized": -729.83
+      "mark": 2949.83,
+      "unrealized": -760.1
     },
     "sports": {
       "n": 5,
       "cost": 7416.99,
-      "mark": 7611.5,
-      "unrealized": 194.51
+      "mark": 7635.41,
+      "unrealized": 218.41
     },
     "tech": {
       "n": 1,
@@ -849,13 +837,11 @@
     "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec": "politics",
     "0x934225abdf22ea08692f5411dd43ea16d859e7b30b880dbe521d8fc2cc3f013f": "geopolitics",
     "0x99dcf0abf02cdbd62e6a17a95c68f7864be5f5779d25d44cf7ea134f5d7979a9": "politics",
-    "0xa0fc80625fe7a800ccaa64904d128e0ed6834d9a08a86ab8acd15890b2827900": "equities",
     "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b": "geopolitics",
     "0xa6c3848b7861841cc9d93a5c2c1d26b3f44e0298a49889968a627214a2b177ae": "geopolitics",
     "0xaba4bb720c6c1b2e48087f5af4a57fd1e9f05814a936e9f6b1c37f10436a34fc": "geopolitics",
     "0xac9719f855755f578e4979f8edb4e17e259e8e1cc79e46bdbde49e23dbd8b98f": "geopolitics",
     "0xae0bce0eab50dc2961c6426b8b4096ff238cbb59408235b629bfbfef3a2c1a12": "geopolitics",
-    "0xb02c1ad730cc59e19e2bf0b908b851c79e0a83f41f04f2538ed7705bc0e3eeb3": "macro",
     "0xbac8d3ca6cc7297022850562d9d66669d5e0a112767337f8a5955417f1984b54": "geopolitics",
     "0xc32a544f65e3a8ffec6499e40290f10fa68a3f4a4819dfd366b6cb1fd7c4be1d": "geopolitics",
     "0xc9763b782d68da2d9adfccfe232a90599edea130dd45f00f67b615a164393293": "geopolitics",
@@ -885,7 +871,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 652,
+      "events": 655,
       "offBy": 2,
       "netGap": -453.21
     },
@@ -2198,8 +2184,11 @@
     ["geopolitics","2026-11-27","e",50723.26,-1467.1,0,0.8225,"Will the U.S. invade Iran before 2027?","No",null],
     ["sports","2026-11-28","s",129.39,0.91,1,0.993,"Lakers vs. Spurs","Spurs",null],
     ["sports","2026-11-29","s",13255.29,240.2,1,0.9822,"USC vs. UCLA","USC",null],
+    ["equities","2026-11-30","s",30.67,2.19,1,0.9333,"Will S&P 500 (SPY) hit (LOW) $690 in November?","No","What will S&P 500 (SPY) hit in November 2026?"],
     ["geopolitics","2026-11-30","s",7757.86,7.77,1,0.999,"Will PP win the most seats in the 2026 Spanish general election?","Yes","Spain General Election Winner"],
     ["geopolitics","2026-11-30","s",15515.73,15.53,1,0.999,"Will PSOE win the most seats in the 2026 Spanish general election?","No","Spain General Election Winner"],
-    ["geopolitics","2026-11-30","s",1612.13,-1612.13,0,0.943,"Will Ulf Kristersson be the next Prime Minister of Sweden?","No","Next Prime Minister of Sweden"]
+    ["geopolitics","2026-11-30","s",1612.13,-1612.13,0,0.943,"Will Ulf Kristersson be the next Prime Minister of Sweden?","No","Next Prime Minister of Sweden"],
+    ["macro","2026-11-30","s",3932.89,19.84,1,0.995,"Will Apple be the largest company in the world by market cap on November 30, 2026?","Yes","Largest Company end of November 2026?"],
+    ["sports","2026-12-01","s",27.59,3.41,1,0.89,"Panthers vs. Buccaneers: O/U 28.5","Over","Panthers vs. Buccaneers"]
   ]
 }
