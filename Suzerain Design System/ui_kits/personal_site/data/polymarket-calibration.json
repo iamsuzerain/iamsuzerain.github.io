@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:54:06Z",
+  "generatedAt": "2026-12-03T07:43:38Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -63,7 +63,7 @@
       "pushes": 10,
       "hitRate": 0.6657,
       "volume": 1919158.41,
-      "realizedPnl": -29561.28,
+      "realizedPnl": -29557.01,
       "roi": -0.0154
     }
   },
@@ -380,8 +380,8 @@
         "winRate": 0.5789,
         "avgImplied": 0.8512,
         "volume": 342596.75,
-        "realizedPnl": -18496.96,
-        "grossPnl": 40882.74,
+        "realizedPnl": -18492.69,
+        "grossPnl": 40887.01,
         "winRateByVolume": 0.5169,
         "wilsonLo": 0.4668,
         "wilsonHi": 0.6835
@@ -566,7 +566,7 @@
       "combined": {
         "n": 274,
         "volume": 2086261.5,
-        "realizedPnl": 57412.48,
+        "realizedPnl": 57416.75,
         "roi": 0.0275,
         "hitRate": 0.8111,
         "avgImplied": 0.8263,
@@ -586,7 +586,7 @@
       "exit": {
         "n": 102,
         "volume": 746841.02,
-        "realizedPnl": 2675.6,
+        "realizedPnl": 2679.87,
         "roi": 0.0036,
         "hitRate": 0.7143,
         "avgImplied": 0.7842,
@@ -748,39 +748,39 @@
   "openBook": {
     "n": 69,
     "cost": 67559.38,
-    "mark": 68431.59,
-    "unrealized": 872.21
+    "mark": 68772.23,
+    "unrealized": 1212.84
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1133.64,
-      "unrealized": -454.86
+      "mark": 1235.34,
+      "unrealized": -353.15
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2457.5,
-      "unrealized": 157.5
+      "mark": 2432.5,
+      "unrealized": 132.5
     },
     "geopolitics": {
       "n": 50,
       "cost": 52128.72,
-      "mark": 53858.68,
-      "unrealized": 1729.96
+      "mark": 54110.04,
+      "unrealized": 1981.33
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 2903.08,
-      "unrealized": -806.85
+      "mark": 2882.35,
+      "unrealized": -827.58
     },
     "sports": {
       "n": 5,
       "cost": 7416.99,
-      "mark": 7612.03,
-      "unrealized": 195.03
+      "mark": 7645.31,
+      "unrealized": 228.32
     },
     "tech": {
       "n": 1,
@@ -2172,11 +2172,11 @@
     ["politics","2026-11-19","e",3139.69,179.82,1,0.942,"Will Hakeem Jeffries be the first Speaker of the House after the 2026 midterms?","Yes","Speaker of the House after the midterms?"],
     ["tech","2026-11-19","s",5142.61,103.22,1,0.9803,"Will Anthropic or OpenAI IPO first?","Anthropic",null],
     ["geopolitics","2026-11-20","e",2763.98,235.72,1,0.4146,"Will Marine Le Pen win the 2027 French presidential election?","Yes","Next French Presidential Election"],
-    ["geopolitics","2026-11-20","e",3541.3,0.3,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-20","e",3541.3,2.39,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["sports","2026-11-22","e",927.42,-4.94,0,0.8912,"Maryland vs. USC","USC",null],
     ["sports","2026-11-22","s",950.61,116.1,1,0.8912,"Maryland vs. USC","USC",null],
     ["tech","2026-11-23","s",4078.65,-4078.65,0,0.946,"Will Jensen Huang rejoin NVIDIA by November 30, 2026?","No","Jensen Huang rejoins NVIDIA by...?"],
-    ["geopolitics","2026-11-24","e",8657.57,240.94,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-24","e",8657.57,243.12,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["politics","2026-11-24","s",27.76,3.08,1,0.9,"Will the Republican Party candidate win the 2026 NC-03 House election by 18% or more?","No","NC-03 House Election Margin of Victory"],
     ["politics","2026-11-24","s",49.71,6.29,1,0.8877,"Will Peggy Flanagan run ahead of Amy Klobuchar?","No","Peggy Flanagan runs behind Amy Klobuchar by...?"],
     ["politics","2026-11-24","e",18599.69,871.07,1,0.8072,"Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?","Yes","Next Prime Minister of Spain?"],
