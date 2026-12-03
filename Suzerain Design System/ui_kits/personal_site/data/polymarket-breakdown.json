@@ -26,7 +26,7 @@
     "positions": 69440,
     "cash": 27386,
     "nav": 96826,
-    "cashBasis": "DERIVED: 2026-12-02 cash plus 2 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
+    "cashBasis": "DERIVED: 2026-12-03 cash plus 0 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
     "cashCursor": 1796256761
   }
 }
