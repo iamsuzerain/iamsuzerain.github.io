@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -11,11 +11,11 @@
     "https://data-api.polymarket.com/v2/positions"
   ],
   "totals": {
-    "trading": 114206,
-    "fees": 3437,
+    "trading": 114732,
+    "fees": 3440,
     "uma": 0,
     "sponsored": 0,
-    "lp": 12020,
+    "lp": 12025,
     "maker": 4386,
     "yield": 331,
     "taker": 82
@@ -23,10 +23,10 @@
   "totalsBasis": "trading and fees from v2/user-pnl; lp/maker/yield/taker summed from their own activity events; sponsored is folded into lp from 2026-10-19 - no first-party split exists, and the total of the two is unchanged",
   "balances": {
     "positionsSource": "polymarket",
-    "positions": 69440,
-    "cash": 27386,
-    "nav": 96826,
-    "cashBasis": "DERIVED: 2026-12-03 cash plus 0 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
-    "cashCursor": 1796256761
+    "positions": 83748,
+    "cash": 13639,
+    "nav": 97386,
+    "cashBasis": "DERIVED: 2026-12-03 cash plus 4 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
+    "cashCursor": 1796356519
   }
 }
