@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:43:38Z",
+  "generatedAt": "2026-12-04T15:00:57Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -59,12 +59,12 @@
     },
     "exit": {
       "n": 357,
-      "wins": 231,
+      "wins": 230,
       "pushes": 10,
-      "hitRate": 0.6657,
-      "volume": 1919158.41,
-      "realizedPnl": -29557.01,
-      "roi": -0.0154
+      "hitRate": 0.6628,
+      "volume": 1919637.24,
+      "realizedPnl": -30033.7,
+      "roi": -0.0156
     }
   },
   "buckets": {
@@ -374,32 +374,32 @@
       {
         "lo": 0.8,
         "hi": 0.9,
-        "n": 79,
-        "wins": 44,
+        "n": 78,
+        "wins": 43,
         "pushes": 3,
-        "winRate": 0.5789,
-        "avgImplied": 0.8512,
-        "volume": 342596.75,
-        "realizedPnl": -18492.69,
-        "grossPnl": 40887.01,
-        "winRateByVolume": 0.5169,
-        "wilsonLo": 0.4668,
-        "wilsonHi": 0.6835
+        "winRate": 0.5733,
+        "avgImplied": 0.851,
+        "volume": 330397.64,
+        "realizedPnl": -18566.9,
+        "grossPnl": 40812.8,
+        "winRateByVolume": 0.4991,
+        "wilsonLo": 0.4605,
+        "wilsonHi": 0.679
       },
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 75,
+        "n": 76,
         "wins": 53,
         "pushes": 1,
-        "winRate": 0.7162,
-        "avgImplied": 0.928,
-        "volume": 490633.76,
-        "realizedPnl": 10142.31,
-        "grossPnl": 31869.51,
-        "winRateByVolume": 0.9313,
-        "wilsonLo": 0.6048,
-        "wilsonHi": 0.8063
+        "winRate": 0.7067,
+        "avgImplied": 0.9277,
+        "volume": 503311.7,
+        "realizedPnl": 9739.83,
+        "grossPnl": 32271.99,
+        "winRateByVolume": 0.9078,
+        "wilsonLo": 0.5956,
+        "wilsonHi": 0.7976
       },
       {
         "lo": 0.95,
@@ -566,7 +566,7 @@
       "combined": {
         "n": 274,
         "volume": 2086261.5,
-        "realizedPnl": 57416.75,
+        "realizedPnl": 57418.89,
         "roi": 0.0275,
         "hitRate": 0.8111,
         "avgImplied": 0.8263,
@@ -586,7 +586,7 @@
       "exit": {
         "n": 102,
         "volume": 746841.02,
-        "realizedPnl": 2679.87,
+        "realizedPnl": 2682.01,
         "roi": 0.0036,
         "hitRate": 0.7143,
         "avgImplied": 0.7842,
@@ -597,13 +597,13 @@
     "macro": {
       "combined": {
         "n": 40,
-        "volume": 531973.2,
-        "realizedPnl": 72677.83,
-        "roi": 0.1366,
-        "hitRate": 0.625,
-        "avgImplied": 0.678,
-        "edge": -0.053,
-        "top1Share": 0.7175
+        "volume": 532452.03,
+        "realizedPnl": 72199.0,
+        "roi": 0.1356,
+        "hitRate": 0.6,
+        "avgImplied": 0.6789,
+        "edge": -0.0789,
+        "top1Share": 0.7156
       },
       "settlement": {
         "n": 22,
@@ -617,13 +617,13 @@
       },
       "exit": {
         "n": 18,
-        "volume": 270632.43,
-        "realizedPnl": -2170.12,
-        "roi": -0.008,
-        "hitRate": 0.5556,
-        "avgImplied": 0.6821,
-        "edge": -0.1265,
-        "top1Share": 0.5065
+        "volume": 271111.26,
+        "realizedPnl": -2648.95,
+        "roi": -0.0098,
+        "hitRate": 0.5,
+        "avgImplied": 0.684,
+        "edge": -0.184,
+        "top1Share": 0.4673
       }
     },
     "other": {
@@ -746,47 +746,53 @@
     }
   },
   "openBook": {
-    "n": 69,
-    "cost": 67559.38,
-    "mark": 68772.23,
-    "unrealized": 1212.84
+    "n": 70,
+    "cost": 81309.13,
+    "mark": 83233.4,
+    "unrealized": 1924.27
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1235.34,
-      "unrealized": -353.15
+      "mark": 1360.71,
+      "unrealized": -227.79
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2432.5,
-      "unrealized": 132.5
+      "mark": 2445.0,
+      "unrealized": 145.0
     },
     "geopolitics": {
       "n": 50,
       "cost": 52128.72,
-      "mark": 54110.04,
-      "unrealized": 1981.33
+      "mark": 54078.98,
+      "unrealized": 1950.26
+    },
+    "macro": {
+      "n": 1,
+      "cost": 13639.44,
+      "mark": 13980.8,
+      "unrealized": 341.36
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 2882.35,
-      "unrealized": -827.58
+      "mark": 2900.91,
+      "unrealized": -809.02
     },
     "sports": {
       "n": 5,
-      "cost": 7416.99,
-      "mark": 7645.31,
-      "unrealized": 228.32
+      "cost": 7527.31,
+      "mark": 7999.38,
+      "unrealized": 472.07
     },
     "tech": {
       "n": 1,
       "cost": 415.24,
-      "mark": 466.67,
-      "unrealized": 51.43
+      "mark": 467.62,
+      "unrealized": 52.38
     }
   },
   "openCategories": {
@@ -833,6 +839,7 @@
     "0x75546dcfa25f2cdd0edb5730ed2dc6f4b03940c2b1cb27eaefba47bfe434345d": "commodities",
     "0x7ad403c3508f8e3912940fd1a913f227591145ca0614074208e0b962d5fcc422": "politics",
     "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa": "geopolitics",
+    "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8": "macro",
     "0x8c1faa77d8ded9f94ffef7fe6326421a9890efd769ddcfd17808985c4a4ba93a": "geopolitics",
     "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec": "politics",
     "0x934225abdf22ea08692f5411dd43ea16d859e7b30b880dbe521d8fc2cc3f013f": "geopolitics",
@@ -871,7 +878,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 655,
+      "events": 654,
       "offBy": 2,
       "netGap": -453.21
     },
@@ -2157,7 +2164,6 @@
     ["sports","2026-11-14","s",1093.66,3.22,1,0.9971,"Northwestern vs. Ohio State","Ohio State",null],
     ["sports","2026-11-15","s",2734.23,44.67,1,0.9839,"Patriots vs. Lions","Lions",null],
     ["sports","2026-11-15","s",126.72,5.28,1,0.96,"Spread: USC (-14.5)","Indiana","USC vs. Indiana"],
-    ["macro","2026-11-16","e",12199.11,76.35,1,0.8718,"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?","Yes","Fed Decision in December?"],
     ["sports","2026-11-16","s",6667.09,68.06,1,0.9899,"Steelers vs. Bengals","Bengals",null],
     ["sports","2026-11-16","s",3461.98,144.25,1,0.96,"49ers vs. Cowboys","49ers",null],
     ["sports","2026-11-16","s",91.0,-91.0,0,0.35,"Steelers vs. Bengals","Steelers",null],
@@ -2172,11 +2178,11 @@
     ["politics","2026-11-19","e",3139.69,179.82,1,0.942,"Will Hakeem Jeffries be the first Speaker of the House after the 2026 midterms?","Yes","Speaker of the House after the midterms?"],
     ["tech","2026-11-19","s",5142.61,103.22,1,0.9803,"Will Anthropic or OpenAI IPO first?","Anthropic",null],
     ["geopolitics","2026-11-20","e",2763.98,235.72,1,0.4146,"Will Marine Le Pen win the 2027 French presidential election?","Yes","Next French Presidential Election"],
-    ["geopolitics","2026-11-20","e",3541.3,2.39,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-20","e",3541.3,3.44,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["sports","2026-11-22","e",927.42,-4.94,0,0.8912,"Maryland vs. USC","USC",null],
     ["sports","2026-11-22","s",950.61,116.1,1,0.8912,"Maryland vs. USC","USC",null],
     ["tech","2026-11-23","s",4078.65,-4078.65,0,0.946,"Will Jensen Huang rejoin NVIDIA by November 30, 2026?","No","Jensen Huang rejoins NVIDIA by...?"],
-    ["geopolitics","2026-11-24","e",8657.57,243.12,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-24","e",8657.57,244.21,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["politics","2026-11-24","s",27.76,3.08,1,0.9,"Will the Republican Party candidate win the 2026 NC-03 House election by 18% or more?","No","NC-03 House Election Margin of Victory"],
     ["politics","2026-11-24","s",49.71,6.29,1,0.8877,"Will Peggy Flanagan run ahead of Amy Klobuchar?","No","Peggy Flanagan runs behind Amy Klobuchar by...?"],
     ["politics","2026-11-24","e",18599.69,871.07,1,0.8072,"Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?","Yes","Next Prime Minister of Spain?"],
@@ -2189,6 +2195,7 @@
     ["geopolitics","2026-11-30","s",15515.73,15.53,1,0.999,"Will PSOE win the most seats in the 2026 Spanish general election?","No","Spain General Election Winner"],
     ["geopolitics","2026-11-30","s",1612.13,-1612.13,0,0.943,"Will Ulf Kristersson be the next Prime Minister of Sweden?","No","Next Prime Minister of Sweden"],
     ["macro","2026-11-30","s",3932.89,19.84,1,0.995,"Will Apple be the largest company in the world by market cap on November 30, 2026?","Yes","Largest Company end of November 2026?"],
-    ["sports","2026-12-01","s",27.59,3.41,1,0.89,"Panthers vs. Buccaneers: O/U 28.5","Over","Panthers vs. Buccaneers"]
+    ["sports","2026-12-01","s",27.59,3.41,1,0.89,"Panthers vs. Buccaneers: O/U 28.5","Over","Panthers vs. Buccaneers"],
+    ["macro","2026-12-03","e",12677.94,-402.48,0,0.906,"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?","Yes","Fed Decision in December?"]
   ]
 }
