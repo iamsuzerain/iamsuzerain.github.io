@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:52:10Z",
+  "generatedAt": "2026-12-08T18:43:44Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -63,7 +63,7 @@
       "pushes": 10,
       "hitRate": 0.6609,
       "volume": 1922269.24,
-      "realizedPnl": -30186.99,
+      "realizedPnl": -30191.26,
       "roi": -0.0157
     }
   },
@@ -380,8 +380,8 @@
         "winRate": 0.5733,
         "avgImplied": 0.851,
         "volume": 330397.64,
-        "realizedPnl": -18560.5,
-        "grossPnl": 40819.2,
+        "realizedPnl": -18564.77,
+        "grossPnl": 40814.93,
         "winRateByVolume": 0.4991,
         "wilsonLo": 0.4605,
         "wilsonHi": 0.679
@@ -566,7 +566,7 @@
       "combined": {
         "n": 274,
         "volume": 2086261.5,
-        "realizedPnl": 57425.29,
+        "realizedPnl": 57421.02,
         "roi": 0.0275,
         "hitRate": 0.8111,
         "avgImplied": 0.8263,
@@ -586,12 +586,12 @@
       "exit": {
         "n": 102,
         "volume": 746841.02,
-        "realizedPnl": 2688.41,
+        "realizedPnl": 2684.14,
         "roi": 0.0036,
         "hitRate": 0.7143,
         "avgImplied": 0.7842,
         "edge": -0.0699,
-        "top1Share": 0.2202
+        "top1Share": 0.2203
       }
     },
     "macro": {
@@ -746,47 +746,47 @@
     }
   },
   "openBook": {
-    "n": 69,
-    "cost": 78677.13,
-    "mark": 80150.72,
-    "unrealized": 1473.59
+    "n": 70,
+    "cost": 78704.93,
+    "mark": 82007.93,
+    "unrealized": 3303.01
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1439.36,
-      "unrealized": -149.14
+      "mark": 1491.15,
+      "unrealized": -97.35
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2450.0,
-      "unrealized": 150.0
+      "mark": 2452.5,
+      "unrealized": 152.5
     },
     "geopolitics": {
       "n": 50,
       "cost": 52128.72,
-      "mark": 53151.16,
-      "unrealized": 1022.44
+      "mark": 54487.28,
+      "unrealized": 2358.56
     },
     "macro": {
       "n": 1,
       "cost": 13639.44,
-      "mark": 14126.06,
-      "unrealized": 486.62
+      "mark": 14242.26,
+      "unrealized": 602.82
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 2958.32,
-      "unrealized": -751.62
+      "mark": 3180.1,
+      "unrealized": -529.83
     },
     "sports": {
-      "n": 4,
-      "cost": 4895.31,
-      "mark": 5559.16,
-      "unrealized": 663.85
+      "n": 5,
+      "cost": 4923.1,
+      "mark": 5687.97,
+      "unrealized": 764.86
     },
     "tech": {
       "n": 1,
@@ -828,6 +828,7 @@
     "0x544545e36d64d4b261bc1e6021bd93363ca1ef5f0e9a30c739110da921115fea": "politics",
     "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846": "geopolitics",
     "0x5fa99b99649ea2468300c6ba3a57f5889afb65ec17b753cfefef2a653c0c2907": "geopolitics",
+    "0x5ff20b6ea51a62cc0e8775b36d704e392f115f86748c5b83789e4a6cb1d99a18": "sports",
     "0x6189539ff1b08bc4052607d89921663ca0de0f0cd70b79c9993d7f9f3211ec3e": "geopolitics",
     "0x637a2423461f5b531fef314e1e14982b80819de217e32f4f96653caa8af2c47a": "geopolitics",
     "0x69f5fada6e9083e7e2e4065d16454019a018aa7db8f0461c5695b842d3d29ab5": "commodities",
@@ -2177,11 +2178,11 @@
     ["politics","2026-11-19","e",3139.69,179.82,1,0.942,"Will Hakeem Jeffries be the first Speaker of the House after the 2026 midterms?","Yes","Speaker of the House after the midterms?"],
     ["tech","2026-11-19","s",5142.61,103.22,1,0.9803,"Will Anthropic or OpenAI IPO first?","Anthropic",null],
     ["geopolitics","2026-11-20","e",2763.98,235.72,1,0.4146,"Will Marine Le Pen win the 2027 French presidential election?","Yes","Next French Presidential Election"],
-    ["geopolitics","2026-11-20","e",3541.3,6.58,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-20","e",3541.3,4.49,1,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["sports","2026-11-22","e",927.42,-4.94,0,0.8912,"Maryland vs. USC","USC",null],
     ["sports","2026-11-22","s",950.61,116.1,1,0.8912,"Maryland vs. USC","USC",null],
     ["tech","2026-11-23","s",4078.65,-4078.65,0,0.946,"Will Jensen Huang rejoin NVIDIA by November 30, 2026?","No","Jensen Huang rejoins NVIDIA by...?"],
-    ["geopolitics","2026-11-24","e",8657.57,247.47,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-24","e",8657.57,245.29,1,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
     ["politics","2026-11-24","s",27.76,3.08,1,0.9,"Will the Republican Party candidate win the 2026 NC-03 House election by 18% or more?","No","NC-03 House Election Margin of Victory"],
     ["politics","2026-11-24","s",49.71,6.29,1,0.8877,"Will Peggy Flanagan run ahead of Amy Klobuchar?","No","Peggy Flanagan runs behind Amy Klobuchar by...?"],
     ["politics","2026-11-24","e",18599.69,871.07,1,0.8072,"Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?","Yes","Next Prime Minister of Spain?"],
