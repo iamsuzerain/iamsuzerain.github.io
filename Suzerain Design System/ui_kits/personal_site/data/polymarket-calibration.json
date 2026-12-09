@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:43:44Z",
+  "generatedAt": "2026-12-09T21:17:40Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,17 +45,17 @@
   },
   "headline": {
     "settlement": {
-      "n": 936,
-      "wins": 836,
+      "n": 938,
+      "wins": 838,
       "pushes": 0,
-      "hitRate": 0.8932,
-      "volume": 5469696.46,
-      "realizedPnl": 130531.3,
-      "roi": 0.0239,
-      "brier": 0.0437,
-      "avgImplied": 0.8711,
-      "edge": 0.0221,
-      "calibrationError": 0.0291
+      "hitRate": 0.8934,
+      "volume": 5499163.99,
+      "realizedPnl": 131945.26,
+      "roi": 0.024,
+      "brier": 0.0436,
+      "avgImplied": 0.8712,
+      "edge": 0.0222,
+      "calibrationError": 0.0292
     },
     "exit": {
       "n": 358,
@@ -207,17 +207,17 @@
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 173,
-        "wins": 166,
+        "n": 174,
+        "wins": 167,
         "pushes": 0,
-        "winRate": 0.9595,
-        "avgImplied": 0.9274,
-        "volume": 839993.67,
-        "realizedPnl": 20998.03,
-        "grossPnl": 97402.93,
-        "winRateByVolume": 0.9545,
-        "wilsonLo": 0.9188,
-        "wilsonHi": 0.9803
+        "winRate": 0.9598,
+        "avgImplied": 0.9273,
+        "volume": 853154.28,
+        "realizedPnl": 22362.92,
+        "grossPnl": 98767.82,
+        "winRateByVolume": 0.9552,
+        "wilsonLo": 0.9193,
+        "wilsonHi": 0.9804
       },
       {
         "lo": 0.95,
@@ -237,16 +237,16 @@
       {
         "lo": 0.99,
         "hi": 1.0,
-        "n": 232,
-        "wins": 231,
+        "n": 233,
+        "wins": 232,
         "pushes": 0,
         "winRate": 0.9957,
-        "avgImplied": 0.995,
-        "volume": 1647377.96,
-        "realizedPnl": 7302.96,
-        "grossPnl": 7585.54,
+        "avgImplied": 0.9951,
+        "volume": 1663684.88,
+        "realizedPnl": 7352.03,
+        "grossPnl": 7634.61,
         "winRateByVolume": 0.9999,
-        "wilsonLo": 0.976,
+        "wilsonLo": 0.9761,
         "wilsonHi": 0.9992
       }
     ],
@@ -596,24 +596,24 @@
     },
     "macro": {
       "combined": {
-        "n": 40,
-        "volume": 532452.03,
-        "realizedPnl": 72199.0,
-        "roi": 0.1356,
-        "hitRate": 0.6,
-        "avgImplied": 0.6789,
-        "edge": -0.0789,
-        "top1Share": 0.7156
+        "n": 42,
+        "volume": 561919.56,
+        "realizedPnl": 73612.96,
+        "roi": 0.131,
+        "hitRate": 0.619,
+        "avgImplied": 0.6918,
+        "edge": -0.0728,
+        "top1Share": 0.7075
       },
       "settlement": {
-        "n": 22,
-        "volume": 261340.77,
-        "realizedPnl": 74847.95,
-        "roi": 0.2864,
-        "hitRate": 0.6818,
-        "avgImplied": 0.6747,
-        "edge": 0.0071,
-        "top1Share": 0.7411
+        "n": 24,
+        "volume": 290808.3,
+        "realizedPnl": 76261.91,
+        "roi": 0.2622,
+        "hitRate": 0.7083,
+        "avgImplied": 0.6977,
+        "edge": 0.0106,
+        "top1Share": 0.7324
       },
       "exit": {
         "n": 18,
@@ -746,53 +746,47 @@
     }
   },
   "openBook": {
-    "n": 70,
-    "cost": 78704.93,
-    "mark": 82007.93,
-    "unrealized": 3303.01
+    "n": 69,
+    "cost": 65237.69,
+    "mark": 67807.69,
+    "unrealized": 2570.0
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1491.15,
-      "unrealized": -97.35
+      "mark": 1522.08,
+      "unrealized": -66.41
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2452.5,
-      "unrealized": 152.5
+      "mark": 2435.0,
+      "unrealized": 135.0
     },
     "geopolitics": {
       "n": 50,
       "cost": 52128.72,
-      "mark": 54487.28,
-      "unrealized": 2358.56
-    },
-    "macro": {
-      "n": 1,
-      "cost": 13639.44,
-      "mark": 14242.26,
-      "unrealized": 602.82
+      "mark": 54530.34,
+      "unrealized": 2401.62
     },
     "politics": {
       "n": 9,
       "cost": 3709.93,
-      "mark": 3180.1,
-      "unrealized": -529.83
+      "mark": 3094.49,
+      "unrealized": -615.44
     },
     "sports": {
       "n": 5,
-      "cost": 4923.1,
-      "mark": 5687.97,
-      "unrealized": 764.86
+      "cost": 5095.3,
+      "mark": 5758.16,
+      "unrealized": 662.86
     },
     "tech": {
       "n": 1,
       "cost": 415.24,
-      "mark": 466.67,
-      "unrealized": 51.43
+      "mark": 467.62,
+      "unrealized": 52.38
     }
   },
   "openCategories": {
@@ -840,7 +834,6 @@
     "0x75546dcfa25f2cdd0edb5730ed2dc6f4b03940c2b1cb27eaefba47bfe434345d": "commodities",
     "0x7ad403c3508f8e3912940fd1a913f227591145ca0614074208e0b962d5fcc422": "politics",
     "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa": "geopolitics",
-    "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8": "macro",
     "0x8c1faa77d8ded9f94ffef7fe6326421a9890efd769ddcfd17808985c4a4ba93a": "geopolitics",
     "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec": "politics",
     "0x934225abdf22ea08692f5411dd43ea16d859e7b30b880dbe521d8fc2cc3f013f": "geopolitics",
@@ -878,7 +871,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 657,
+      "events": 658,
       "offBy": 2,
       "netGap": -453.21
     },
@@ -2199,6 +2192,8 @@
     ["macro","2026-12-03","e",12677.94,-402.48,0,0.906,"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?","Yes","Fed Decision in December?"],
     ["sports","2026-12-05","s",16110.1,16.13,1,0.999,"Wake Forest vs. Miami (FL)","Wake Forest",null],
     ["sports","2026-12-05","e",2632.0,-159.69,0,0.94,"Will Jeremiah Smith win the 2026 Heisman Trophy?","Yes","NCAA Football: 2026 Heisman Award Winner"],
-    ["sports","2026-12-06","s",3042.76,376.07,1,0.89,"Texas vs. Georgia","Georgia",null]
+    ["sports","2026-12-06","s",3042.76,376.07,1,0.89,"Texas vs. Georgia","Georgia",null],
+    ["macro","2026-12-09","s",16306.92,49.07,1,0.997,"Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?","No","Fed Decision in December?"],
+    ["macro","2026-12-09","s",13160.61,1364.89,1,0.906,"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?","Yes","Fed Decision in December?"]
   ]
 }
