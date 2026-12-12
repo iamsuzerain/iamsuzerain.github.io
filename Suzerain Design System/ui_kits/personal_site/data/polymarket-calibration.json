@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:41:47Z",
+  "generatedAt": "2026-12-12T22:22:32Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -46,25 +46,25 @@
   "headline": {
     "settlement": {
       "n": 917,
-      "wins": 838,
+      "wins": 837,
       "pushes": 0,
-      "hitRate": 0.9138,
-      "volume": 5430254.51,
-      "realizedPnl": 151997.05,
-      "roi": 0.028,
-      "brier": 0.046,
-      "avgImplied": 0.8897,
-      "edge": 0.0241,
-      "calibrationError": 0.0286
+      "hitRate": 0.9128,
+      "volume": 5421519.26,
+      "realizedPnl": 155453.97,
+      "roi": 0.0287,
+      "brier": 0.0462,
+      "avgImplied": 0.889,
+      "edge": 0.0238,
+      "calibrationError": 0.0289
     },
     "exit": {
       "n": 361,
-      "wins": 225,
+      "wins": 226,
       "pushes": 10,
-      "hitRate": 0.641,
-      "volume": 1963569.72,
-      "realizedPnl": -85976.11,
-      "roi": -0.0438
+      "hitRate": 0.6439,
+      "volume": 1972726.64,
+      "realizedPnl": -87882.38,
+      "roi": -0.0445
     }
   },
   "buckets": {
@@ -77,9 +77,9 @@
         "pushes": 0,
         "winRate": 0.0833,
         "avgImplied": 0.0255,
-        "volume": 2855.06,
-        "realizedPnl": 1739.95,
-        "grossPnl": 7431.53,
+        "volume": 2855.0,
+        "realizedPnl": 1740.02,
+        "grossPnl": 7431.6,
         "winRateByVolume": 0.001,
         "wilsonLo": 0.0149,
         "wilsonHi": 0.3539
@@ -91,11 +91,11 @@
         "wins": 1,
         "pushes": 0,
         "winRate": 0.2,
-        "avgImplied": 0.1393,
-        "volume": 3777.13,
-        "realizedPnl": -2924.79,
-        "grossPnl": 4296.25,
-        "winRateByVolume": 0.0441,
+        "avgImplied": 0.1297,
+        "volume": 4581.06,
+        "realizedPnl": 1994.61,
+        "grossPnl": 9215.65,
+        "winRateByVolume": 0.2119,
         "wilsonLo": 0.0362,
         "wilsonHi": 0.6245
       },
@@ -117,17 +117,17 @@
       {
         "lo": 0.3,
         "hi": 0.4,
-        "n": 20,
+        "n": 21,
         "wins": 7,
         "pushes": 0,
-        "winRate": 0.35,
-        "avgImplied": 0.3524,
-        "volume": 18664.45,
-        "realizedPnl": -17603.44,
-        "grossPnl": 18982.88,
-        "winRateByVolume": 0.0199,
-        "wilsonLo": 0.1812,
-        "wilsonHi": 0.5671
+        "winRate": 0.3333,
+        "avgImplied": 0.3513,
+        "volume": 19788.14,
+        "realizedPnl": -18727.13,
+        "grossPnl": 20106.57,
+        "winRateByVolume": 0.0188,
+        "wilsonLo": 0.1719,
+        "wilsonHi": 0.5463
       },
       {
         "lo": 0.4,
@@ -207,31 +207,31 @@
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 174,
-        "wins": 167,
+        "n": 175,
+        "wins": 168,
         "pushes": 0,
-        "winRate": 0.9598,
-        "avgImplied": 0.9273,
-        "volume": 853154.28,
-        "realizedPnl": 22362.92,
-        "grossPnl": 98767.82,
+        "winRate": 0.96,
+        "avgImplied": 0.9274,
+        "volume": 853576.23,
+        "realizedPnl": 22385.97,
+        "grossPnl": 98790.87,
         "winRateByVolume": 0.9552,
-        "wilsonLo": 0.9193,
-        "wilsonHi": 0.9804
+        "wilsonLo": 0.9197,
+        "wilsonHi": 0.9805
       },
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 302,
-        "wins": 300,
+        "n": 300,
+        "wins": 298,
         "pushes": 0,
-        "winRate": 0.9934,
-        "avgImplied": 0.9715,
-        "volume": 2434798.41,
-        "realizedPnl": 65315.9,
-        "grossPnl": 67691.06,
+        "winRate": 0.9933,
+        "avgImplied": 0.9716,
+        "volume": 2423713.65,
+        "realizedPnl": 64953.99,
+        "grossPnl": 67329.15,
         "winRateByVolume": 0.9995,
-        "wilsonLo": 0.9762,
+        "wilsonLo": 0.976,
         "wilsonHi": 0.9982
       },
       {
@@ -259,10 +259,10 @@
         "pushes": 2,
         "winRate": 0.4667,
         "avgImplied": 0.0397,
-        "volume": 1695.46,
-        "realizedPnl": 2072.55,
-        "grossPnl": 2376.77,
-        "winRateByVolume": 0.6704,
+        "volume": 1695.26,
+        "realizedPnl": 2072.75,
+        "grossPnl": 2376.97,
+        "winRateByVolume": 0.6703,
         "wilsonLo": 0.2481,
         "wilsonHi": 0.6988
       },
@@ -273,11 +273,11 @@
         "wins": 6,
         "pushes": 0,
         "winRate": 0.6667,
-        "avgImplied": 0.148,
-        "volume": 71199.64,
-        "realizedPnl": -1278.84,
-        "grossPnl": 14467.82,
-        "winRateByVolume": 0.6336,
+        "avgImplied": 0.1427,
+        "volume": 70395.7,
+        "realizedPnl": -474.9,
+        "grossPnl": 15271.76,
+        "winRateByVolume": 0.6294,
         "wilsonLo": 0.3542,
         "wilsonHi": 0.8794
       },
@@ -299,32 +299,32 @@
       {
         "lo": 0.3,
         "hi": 0.4,
-        "n": 12,
-        "wins": 5,
+        "n": 13,
+        "wins": 6,
         "pushes": 2,
-        "winRate": 0.5,
-        "avgImplied": 0.3468,
-        "volume": 10826.15,
-        "realizedPnl": -362.31,
-        "grossPnl": 2156.51,
-        "winRateByVolume": 0.4177,
-        "wilsonLo": 0.2366,
-        "wilsonHi": 0.7634
+        "winRate": 0.5455,
+        "avgImplied": 0.3454,
+        "volume": 18194.94,
+        "realizedPnl": 7059.64,
+        "grossPnl": 9578.46,
+        "winRateByVolume": 0.6536,
+        "wilsonLo": 0.2801,
+        "wilsonHi": 0.7873
       },
       {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 11,
-        "wins": 10,
+        "n": 10,
+        "wins": 9,
         "pushes": 0,
-        "winRate": 0.9091,
-        "avgImplied": 0.4374,
-        "volume": 41797.01,
-        "realizedPnl": 15479.57,
-        "grossPnl": 15740.77,
-        "winRateByVolume": 0.9963,
-        "wilsonLo": 0.6226,
-        "wilsonHi": 0.9838
+        "winRate": 0.9,
+        "avgImplied": 0.4388,
+        "volume": 33304.53,
+        "realizedPnl": 10708.63,
+        "grossPnl": 10969.83,
+        "winRateByVolume": 0.9953,
+        "wilsonLo": 0.5958,
+        "wilsonHi": 0.9821
       },
       {
         "lo": 0.5,
@@ -405,16 +405,16 @@
         "lo": 0.95,
         "hi": 0.99,
         "n": 79,
-        "wins": 57,
+        "wins": 58,
         "pushes": 0,
-        "winRate": 0.7215,
+        "winRate": 0.7342,
         "avgImplied": 0.9676,
-        "volume": 639134.98,
-        "realizedPnl": -42202.53,
-        "grossPnl": 56745.73,
-        "winRateByVolume": 0.5893,
-        "wilsonLo": 0.6142,
-        "wilsonHi": 0.8083
+        "volume": 650219.73,
+        "realizedPnl": -47563.95,
+        "grossPnl": 62252.17,
+        "winRateByVolume": 0.6312,
+        "wilsonLo": 0.6276,
+        "wilsonHi": 0.8191
       },
       {
         "lo": 0.99,
@@ -564,34 +564,34 @@
     },
     "geopolitics": {
       "combined": {
-        "n": 264,
-        "volume": 2098587.42,
-        "realizedPnl": 55047.77,
-        "roi": 0.0262,
-        "hitRate": 0.8423,
-        "avgImplied": 0.8646,
-        "edge": -0.0223,
-        "top1Share": 0.1936
+        "n": 263,
+        "volume": 2098587.14,
+        "realizedPnl": 56575.37,
+        "roi": 0.027,
+        "hitRate": 0.8417,
+        "avgImplied": 0.8611,
+        "edge": -0.0194,
+        "top1Share": 0.1765
       },
       "settlement": {
-        "n": 161,
-        "volume": 1369981.87,
-        "realizedPnl": 55006.5,
-        "roi": 0.0402,
-        "hitRate": 0.9441,
-        "avgImplied": 0.922,
-        "edge": 0.0221,
-        "top1Share": 0.3457
+        "n": 160,
+        "volume": 1360824.67,
+        "realizedPnl": 58440.37,
+        "roi": 0.0429,
+        "hitRate": 0.9375,
+        "avgImplied": 0.9174,
+        "edge": 0.0201,
+        "top1Share": 0.324
       },
       "exit": {
         "n": 103,
-        "volume": 728605.55,
-        "realizedPnl": 41.27,
-        "roi": 0.0001,
-        "hitRate": 0.6768,
-        "avgImplied": 0.775,
-        "edge": -0.0982,
-        "top1Share": 0.174
+        "volume": 737762.47,
+        "realizedPnl": -1865.0,
+        "roi": -0.0025,
+        "hitRate": 0.6869,
+        "avgImplied": 0.7736,
+        "edge": -0.0867,
+        "top1Share": 0.1912
       }
     },
     "macro": {
@@ -650,23 +650,23 @@
     },
     "politics": {
       "combined": {
-        "n": 326,
-        "volume": 1922844.1,
-        "realizedPnl": 54515.68,
+        "n": 327,
+        "volume": 1923266.05,
+        "realizedPnl": 54538.73,
         "roi": 0.0284,
-        "hitRate": 0.8478,
-        "avgImplied": 0.8515,
-        "edge": -0.0037,
-        "top1Share": 0.061
+        "hitRate": 0.8483,
+        "avgImplied": 0.8518,
+        "edge": -0.0035,
+        "top1Share": 0.0609
       },
       "settlement": {
-        "n": 232,
-        "volume": 1550691.97,
-        "realizedPnl": 63901.15,
+        "n": 233,
+        "volume": 1551113.92,
+        "realizedPnl": 63924.2,
         "roi": 0.0412,
-        "hitRate": 0.931,
-        "avgImplied": 0.8985,
-        "edge": 0.0325,
+        "hitRate": 0.9313,
+        "avgImplied": 0.8987,
+        "edge": 0.0326,
         "top1Share": 0.0864
       },
       "exit": {
@@ -746,41 +746,41 @@
     }
   },
   "openBook": {
-    "n": 73,
-    "cost": 71454.48,
-    "mark": 73476.89,
-    "unrealized": 2022.41
+    "n": 72,
+    "cost": 71032.53,
+    "mark": 73553.86,
+    "unrealized": 2521.33
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1495.63,
-      "unrealized": -92.87
+      "mark": 1429.89,
+      "unrealized": -158.61
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2463.75,
-      "unrealized": 163.75
+      "mark": 2491.25,
+      "unrealized": 191.25
     },
     "geopolitics": {
       "n": 54,
       "cost": 59506.26,
-      "mark": 61420.24,
-      "unrealized": 1913.98
+      "mark": 62015.16,
+      "unrealized": 2508.9
     },
     "politics": {
-      "n": 9,
-      "cost": 2549.18,
-      "mark": 1863.61,
-      "unrealized": -685.57
+      "n": 8,
+      "cost": 2127.23,
+      "mark": 1416.82,
+      "unrealized": -710.41
     },
     "sports": {
       "n": 5,
       "cost": 5095.3,
-      "mark": 5765.09,
-      "unrealized": 669.79
+      "mark": 5732.18,
+      "unrealized": 636.88
     },
     "tech": {
       "n": 1,
@@ -810,7 +810,6 @@
     "0x34ed4ad7a7825f168e1084f53e8f60a161579d783b2740e50aa52f710925a136": "geopolitics",
     "0x369bee1b41b43b0020cd546f49a766db25e9a02ae6dc22a52ed459f13f4ca8d6": "culture",
     "0x3a8209fbd45fef3be23fb3480eb1c961c85f7bdd07d4a3391f5949252156c594": "geopolitics",
-    "0x3e81fd787c83e13826013af0570a318e6b9d0efba02dea1794060877c6ddd644": "politics",
     "0x467ec6d5202bc4823b4bf3231ba337c5da1ae2d698c2134808c036da6155e7dd": "geopolitics",
     "0x48d47eede033257e77d676631e6f805d5e1848c0567589030a3a76a862fa1e47": "sports",
     "0x4915ebe25b6b09c4a5ac8776e9f0c54bbeb4ea33ccadf89b7fd10c9d18d17511": "politics",
@@ -872,12 +871,12 @@
     "conversions": {
       "rows": 58,
       "usd": 99058.43,
-      "unattributed": 1
+      "unattributed": 0
     },
     "cashCheck": {
-      "events": 659,
+      "events": 660,
       "offBy": 6,
-      "netGap": -12132.55
+      "netGap": -10604.95
     },
     "splitOnly": {
       "legs": 2,
@@ -1798,8 +1797,8 @@
     ["commodities","2026-09-01","s",104.56,6.44,1,0.942,"Will WTI Crude Oil (WTI) hit (HIGH) $90 in September?","Yes","What will WTI Crude Oil (WTI) hit in September 2026?"],
     ["commodities","2026-09-01","s",2958.33,64.85,1,0.9785,"Will WTI Crude Oil (WTI) hit (HIGH) $85 in September?","Yes","What will WTI Crude Oil (WTI) hit in September 2026?"],
     ["commodities","2026-09-01","s",15080.68,435.66,1,0.9719,"Kharg Island no longer under Iranian control by August 31?","No","Kharg Island no longer under Iranian control by...?"],
-    ["geopolitics","2026-09-01","e",9668.14,-8948.51,0,0.9602,"Will Augusto Cury win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
-    ["geopolitics","2026-09-01","s",0.04,0.83,0,0.0,"Will Pablo Mar\u00e7al win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-09-01","e",15163.97,-14444.34,0,0.9602,"Will Augusto Cury win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
+    ["geopolitics","2026-09-01","s",0.03,0.85,0,0.0,"Will Pablo Mar\u00e7al win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["geopolitics","2026-09-01","s",1025.14,40.49,1,0.962,"US-Iran Final Nuclear Deal by August 31, 2026?","No","US-Iran Final Nuclear Deal by\u2026?"],
     ["geopolitics","2026-09-01","s",5872.0,696.81,1,0.8939,"Will Iran target Ukraine by August 31, 2026?","No","Will Iran target Ukraine by...?"],
     ["geopolitics","2026-09-01","s",3603.8,636.46,1,0.8499,"Israel withdraws from Lebanon by August 31, 2026?","No","Israel withdraws from Lebanon by...?"],
@@ -1811,7 +1810,7 @@
     ["politics","2026-09-02","s",10996.32,10.57,1,0.999,"Will Seth Moulton be the Democratic nominee for Senate in Massachusetts?","No","Massachusetts Democratic Senate Primary Winner"],
     ["politics","2026-09-02","s",11007.41,10.58,1,0.999,"Will Ed Markey be the Democratic nominee for Senate in Massachusetts?","Yes","Massachusetts Democratic Senate Primary Winner"],
     ["sports","2026-09-02","s",20220.55,19.46,1,0.999,"Will OFI win on 2026-09-02?","No","AEK vs. OFI"],
-    ["geopolitics","2026-09-03","e",0.55,21.33,1,0.0001,"Will Ronaldo Caiado win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-09-03","e",0.35,21.53,1,0.0001,"Will Ronaldo Caiado win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["geopolitics","2026-09-03","s",3.95,1.05,1,0.79,"Israel x Iran ceasefire continues through August 31?","Yes","Israel x Iran ceasefire continues through...?"],
     ["commodities","2026-09-04","e",12411.62,-7480.15,0,0.84,"US announces end of Iranian blockade by September 30, 2026?","Yes","US announces end of Iranian blockade by...?"],
     ["commodities","2026-09-04","s",375.23,3.73,1,0.9901,"Will WTI Crude Oil (WTI) hit (LOW) $75 Week of August 31 2026?","No","What will WTI Crude Oil (WTI) hit Week of August 31 2026?"],
@@ -1872,7 +1871,7 @@
     ["geopolitics","2026-09-22","s",4.3,-4.3,0,0.86,"Trump x Greenland deal signed by December 31?","No","Trump x Greenland deal signed by...?"],
     ["sports","2026-09-22","s",760.0,40.0,1,0.95,"Giants vs. Rams: O/U 69.5","Under","Giants vs. Rams"],
     ["sports","2026-09-22","s",26.0,-26.0,0,0.26,"Giants vs. Rams","Giants",null],
-    ["geopolitics","2026-09-23","s",0.13,4.5,0,0.0,"Will Jair Bolsonaro win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-09-23","s",0.08,4.55,0,0.0,"Will Jair Bolsonaro win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["sports","2026-09-23","s",504.64,-504.64,0,0.5046,"Will New York Yankees win the 2026 AL East title?","Yes","MLB: 2026 AL East Champion"],
     ["geopolitics","2026-09-24","s",848.56,27.44,1,0.9687,"Will Benjamin Netanyahu visit New York City by September 30?","Yes","Will Netanyahu visit New York City by...?"],
     ["politics","2026-09-25","s",21.72,0.21,1,0.9904,"Democratic Senate odds 62-64% on September 25?","No","Democratic Senate odds on September 25?"],
@@ -1920,7 +1919,7 @@
     ["sports","2026-10-01","s",1379.68,13.94,1,0.99,"Boston Red Sox vs. New York Yankees","New York Yankees",null],
     ["sports","2026-10-01","s",148.71,6.2,1,0.96,"Will China PR vs. Turkmenistan end in a draw?","Yes","China PR vs. Turkmenistan"],
     ["commodities","2026-10-02","e",574.14,-494.14,0,0.5741,"Will WTI Crude Oil (WTI) hit (LOW) $70 in October?","Yes","What will WTI Crude Oil (WTI) hit in October 2026?"],
-    ["geopolitics","2026-10-02","e",28177.67,-61.9,0,0.9765,"Will Renan Santos win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
+    ["geopolitics","2026-10-02","e",33766.59,72.51,1,0.9765,"Will Renan Santos win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
     ["geopolitics","2026-10-02","s",43.33,6.77,1,0.8648,"Israel Election: Joint List Effectively Banned?","No",null],
     ["politics","2026-10-02","e",522.86,-36.17,0,0.25,"Will Missouri enact a data center moratorium by December 31, 2027?","Yes","Missouri enacts data center moratorium by...?"],
     ["politics","2026-10-02","e",698.18,42.22,1,0.9326,"Will the Republican Party win the NY-19 House seat?","No","NY-19 House Election Winner"],
@@ -1933,9 +1932,7 @@
     ["sports","2026-10-04","s",200.0,300.0,1,0.4,"Spread: Jaguars (-1.5)","Jaguars","Jaguars vs. Bengals"],
     ["sports","2026-10-04","s",39.0,-39.0,0,0.39,"Rams vs. Eagles","Eagles",null],
     ["geopolitics","2026-10-05","s",46446.75,2096.21,1,0.9568,"Will any presidential candidate win outright in the first round of the Brazil election?","No",null],
-    ["geopolitics","2026-10-05","s",5588.93,134.41,1,0.9765,"Will Renan Santos win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
     ["geopolitics","2026-10-05","e",2219.19,427.5,1,0.8103,"Israel and Lebanon normalize relations before 2027?","No",null],
-    ["geopolitics","2026-10-05","s",5495.83,227.5,1,0.9602,"Will Augusto Cury win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
     ["macro","2026-10-05","e",1212.0,-200.32,0,0.808,"Will the Fed increase interest rates by 25 bps after the October 2026 meeting?","No","Fed Decision in October?"],
     ["politics","2026-10-07","e",7747.54,146.16,1,0.9717,"Will the Republican Party hold exactly 55 Senate seats after the 2026 midterm elections?","No","Republican Senate seats after the 2026 midterm elections?"],
     ["politics","2026-10-07","e",332.37,-34.7,0,0.8155,"Will the Democrats win the Vermont governor race in 2026?","No","Vermont Governor Election Winner"],
@@ -1962,7 +1959,7 @@
     ["geopolitics","2026-10-14","e",959.2,40.53,1,0.71,"Will Benjamin Netanyahu be the next Prime Minister of Israel?","No","Prime Minister of Israel after the next election?"],
     ["politics","2026-10-14","e",85.86,12.86,1,0.8654,"Will Republicans win the Michigan, Minnesota, and New Hampshire Senate seats?","No","Senate Combo: Michigan, Minnesota, New Hampshire"],
     ["politics","2026-10-14","e",553.16,32.74,1,0.9347,"Republican House odds hit 20% by October 31?","No","Republican House odds hit __ by October 31?"],
-    ["geopolitics","2026-10-15","e",8492.48,4770.94,1,0.4232,"Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-10-15","e",7368.79,7421.95,1,0.3293,"Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["sports","2026-10-15","s",300.94,52.27,1,0.852,"Shohei Ohtani: Home Runs O/U 0.5","Under","Milwaukee Brewers vs. Los Angeles Dodgers - Player Props"],
     ["geopolitics","2026-10-16","s",4.97,0.03,1,0.9933,"Lula flips Bolsonaro for Brazil president by October 15?","No","Lula flips Bolsonaro for Brazil president by...?"],
     ["sports","2026-10-16","s",2911.7,1645.64,1,0.6389,"Will the Los Angeles Dodgers win the 2026 World Series?","No","MLB World Series Champion 2026"],
@@ -1982,11 +1979,12 @@
     ["sports","2026-10-24","s",1807.98,1.83,1,0.999,"Kansas State vs. Arizona State","Arizona State",null],
     ["sports","2026-10-24","s",2251.19,15.88,1,0.993,"Oklahoma vs. Mississippi State","Oklahoma",null],
     ["sports","2026-10-24","s",1767.67,13.24,1,0.9926,"Oregon vs. Illinois","Illinois",null],
-    ["geopolitics","2026-10-25","e",3282.3,3536.43,1,0.1955,"Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-10-25","e",2478.36,4340.37,1,0.1476,"Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["sports","2026-10-25","s",5842.27,5.85,1,0.999,"USC vs. Wisconsin","Wisconsin",null],
     ["geopolitics","2026-10-26","s",28715.69,816.5,1,0.9724,"Will Fl\u00e1vio Bolsonaro win the second round of the 2026 Brazilian presidential election by at least 12%?","No","Brazil Presidential Election Second Round: Margin of Victory"],
+    ["geopolitics","2026-10-26","s",1123.69,-1123.69,0,0.3293,"Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["geopolitics","2026-10-26","s",1837.76,-1837.76,0,0.86,"Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?","No","Brazil Presidential Election"],
-    ["geopolitics","2026-10-26","s",166.61,685.73,1,0.1955,"Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
+    ["geopolitics","2026-10-26","s",970.54,5605.13,1,0.1476,"Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?","Yes","Brazil Presidential Election"],
     ["politics","2026-10-26","s",546.89,-546.89,0,0.95,"Will Flavio Bolsonaro win the most votes in the second round of the Brazil presidential election in the city of Rio de Janeiro?","Yes","Brazil Presidential Election Second Round: Winner in Rio de Janeiro City"],
     ["politics","2026-10-26","e",612.42,42.8,1,0.93,"Republican Senate odds hit 60% by October 31?","No","Republican Senate odds hit __ by October 31?"],
     ["sports","2026-10-26","e",2161.49,29.97,1,0.9666,"Will Lionel Messi win the 2026 Ballon d'Or?","No","Ballon d'Or Winner 2026"],
@@ -2180,6 +2178,7 @@
     ["geopolitics","2026-12-10","e",3039.8,-39.51,0,0.3715,"Will David Lisnard win the 2027 French presidential election?","Yes","Next French Presidential Election"],
     ["geopolitics","2026-12-10","s",24865.11,272.89,1,0.9891,"Will Gadi Eizenkot be the next Prime Minister of Israel?","Yes","Prime Minister of Israel after the next election?"],
     ["politics","2026-12-10","e",2216.84,14.51,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
-    ["tech","2026-12-10","s",388.94,12.67,1,0.9684,"Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?","Yes","NVIDIA (NVDA) files its Q3 10-Q by...?"]
+    ["tech","2026-12-10","s",388.94,12.67,1,0.9684,"Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?","Yes","NVIDIA (NVDA) files its Q3 10-Q by...?"],
+    ["politics","2026-12-12","s",421.95,23.05,1,0.9482,"Will Tina Kotek underperform Kamala in Oregon?","Yes","Which Dems will underperform Kamala?"]
   ]
 }
