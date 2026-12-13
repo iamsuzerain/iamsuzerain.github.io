@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:22:32Z",
+  "generatedAt": "2026-12-13T21:51:17Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,25 +45,25 @@
   },
   "headline": {
     "settlement": {
-      "n": 917,
-      "wins": 837,
+      "n": 920,
+      "wins": 839,
       "pushes": 0,
-      "hitRate": 0.9128,
-      "volume": 5421519.26,
-      "realizedPnl": 155453.97,
-      "roi": 0.0287,
-      "brier": 0.0462,
-      "avgImplied": 0.889,
-      "edge": 0.0238,
-      "calibrationError": 0.0289
+      "hitRate": 0.912,
+      "volume": 5421727.54,
+      "realizedPnl": 155253.26,
+      "roi": 0.0286,
+      "brier": 0.0461,
+      "avgImplied": 0.8883,
+      "edge": 0.0236,
+      "calibrationError": 0.0292
     },
     "exit": {
       "n": 361,
       "wins": 226,
       "pushes": 10,
       "hitRate": 0.6439,
-      "volume": 1972726.64,
-      "realizedPnl": -87882.38,
+      "volume": 1975203.11,
+      "realizedPnl": -87856.77,
       "roi": -0.0445
     }
   },
@@ -102,17 +102,17 @@
       {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 11,
+        "n": 12,
         "wins": 2,
         "pushes": 0,
-        "winRate": 0.1818,
-        "avgImplied": 0.2565,
-        "volume": 3440.87,
-        "realizedPnl": -2963.87,
-        "grossPnl": 3648.67,
-        "winRateByVolume": 0.0391,
-        "wilsonLo": 0.0514,
-        "wilsonHi": 0.477
+        "winRate": 0.1667,
+        "avgImplied": 0.2519,
+        "volume": 3641.98,
+        "realizedPnl": -3164.98,
+        "grossPnl": 3849.78,
+        "winRateByVolume": 0.037,
+        "wilsonLo": 0.047,
+        "wilsonHi": 0.448
       },
       {
         "lo": 0.3,
@@ -192,17 +192,17 @@
       {
         "lo": 0.8,
         "hi": 0.9,
-        "n": 83,
-        "wins": 73,
+        "n": 84,
+        "wins": 74,
         "pushes": 0,
-        "winRate": 0.8795,
-        "avgImplied": 0.8582,
-        "volume": 281200.94,
-        "realizedPnl": -56957.13,
-        "grossPnl": 115593.43,
+        "winRate": 0.881,
+        "avgImplied": 0.8587,
+        "volume": 281203.24,
+        "realizedPnl": -56956.87,
+        "grossPnl": 115593.69,
         "winRateByVolume": 0.6932,
-        "wilsonLo": 0.7922,
-        "wilsonHi": 0.9332
+        "wilsonLo": 0.7945,
+        "wilsonHi": 0.934
       },
       {
         "lo": 0.9,
@@ -222,16 +222,16 @@
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 300,
-        "wins": 298,
+        "n": 301,
+        "wins": 299,
         "pushes": 0,
-        "winRate": 0.9933,
+        "winRate": 0.9934,
         "avgImplied": 0.9716,
-        "volume": 2423713.65,
-        "realizedPnl": 64953.99,
-        "grossPnl": 67329.15,
+        "volume": 2423718.52,
+        "realizedPnl": 64954.13,
+        "grossPnl": 67329.29,
         "winRateByVolume": 0.9995,
-        "wilsonLo": 0.976,
+        "wilsonLo": 0.9761,
         "wilsonHi": 0.9982
       },
       {
@@ -304,10 +304,10 @@
         "pushes": 2,
         "winRate": 0.5455,
         "avgImplied": 0.3454,
-        "volume": 18194.94,
-        "realizedPnl": 7059.64,
-        "grossPnl": 9578.46,
-        "winRateByVolume": 0.6536,
+        "volume": 20665.49,
+        "realizedPnl": 7085.18,
+        "grossPnl": 9552.92,
+        "winRateByVolume": 0.5754,
         "wilsonLo": 0.2801,
         "wilsonHi": 0.7873
       },
@@ -379,9 +379,9 @@
         "pushes": 2,
         "winRate": 0.5526,
         "avgImplied": 0.851,
-        "volume": 331558.39,
-        "realizedPnl": -20171.85,
-        "grossPnl": 41951.47,
+        "volume": 331564.31,
+        "realizedPnl": -20171.78,
+        "grossPnl": 41951.54,
         "winRateByVolume": 0.4672,
         "wilsonLo": 0.441,
         "wilsonHi": 0.6592
@@ -565,9 +565,9 @@
     "geopolitics": {
       "combined": {
         "n": 263,
-        "volume": 2098587.14,
-        "realizedPnl": 56575.37,
-        "roi": 0.027,
+        "volume": 2101057.69,
+        "realizedPnl": 56600.91,
+        "roi": 0.0269,
         "hitRate": 0.8417,
         "avgImplied": 0.8611,
         "edge": -0.0194,
@@ -585,13 +585,13 @@
       },
       "exit": {
         "n": 103,
-        "volume": 737762.47,
-        "realizedPnl": -1865.0,
+        "volume": 740233.02,
+        "realizedPnl": -1839.46,
         "roi": -0.0025,
         "hitRate": 0.6869,
         "avgImplied": 0.7736,
         "edge": -0.0867,
-        "top1Share": 0.1912
+        "top1Share": 0.1913
       }
     },
     "macro": {
@@ -650,29 +650,29 @@
     },
     "politics": {
       "combined": {
-        "n": 327,
-        "volume": 1923266.05,
-        "realizedPnl": 54538.73,
+        "n": 328,
+        "volume": 1923274.27,
+        "realizedPnl": 54539.06,
         "roi": 0.0284,
-        "hitRate": 0.8483,
-        "avgImplied": 0.8518,
-        "edge": -0.0035,
+        "hitRate": 0.8488,
+        "avgImplied": 0.852,
+        "edge": -0.0032,
         "top1Share": 0.0609
       },
       "settlement": {
-        "n": 233,
-        "volume": 1551113.92,
-        "realizedPnl": 63924.2,
+        "n": 234,
+        "volume": 1551116.22,
+        "realizedPnl": 63924.46,
         "roi": 0.0412,
-        "hitRate": 0.9313,
+        "hitRate": 0.9316,
         "avgImplied": 0.8987,
-        "edge": 0.0326,
+        "edge": 0.0329,
         "top1Share": 0.0864
       },
       "exit": {
         "n": 94,
-        "volume": 372152.13,
-        "realizedPnl": -9385.47,
+        "volume": 372158.05,
+        "realizedPnl": -9385.4,
         "roi": -0.0252,
         "hitRate": 0.6333,
         "avgImplied": 0.7355,
@@ -682,24 +682,24 @@
     },
     "sports": {
       "combined": {
-        "n": 398,
-        "volume": 1228678.77,
-        "realizedPnl": -116.76,
-        "roi": -0.0001,
-        "hitRate": 0.8237,
-        "avgImplied": 0.8296,
-        "edge": -0.0059,
-        "top1Share": 0.1052
+        "n": 400,
+        "volume": 1228884.75,
+        "realizedPnl": -317.73,
+        "roi": -0.0003,
+        "hitRate": 0.8221,
+        "avgImplied": 0.8284,
+        "edge": -0.0063,
+        "top1Share": 0.1049
       },
       "settlement": {
-        "n": 333,
-        "volume": 1021113.03,
-        "realizedPnl": 16345.19,
-        "roi": 0.016,
-        "hitRate": 0.8799,
-        "avgImplied": 0.8496,
-        "edge": 0.0303,
-        "top1Share": 0.0534
+        "n": 335,
+        "volume": 1021319.01,
+        "realizedPnl": 16144.22,
+        "roi": 0.0158,
+        "hitRate": 0.8776,
+        "avgImplied": 0.848,
+        "edge": 0.0296,
+        "top1Share": 0.0531
       },
       "exit": {
         "n": 65,
@@ -746,41 +746,41 @@
     }
   },
   "openBook": {
-    "n": 72,
-    "cost": 71032.53,
-    "mark": 73553.86,
-    "unrealized": 2521.33
+    "n": 70,
+    "cost": 68362.4,
+    "mark": 71411.79,
+    "unrealized": 3049.39
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1429.89,
-      "unrealized": -158.61
+      "mark": 1402.03,
+      "unrealized": -186.46
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2491.25,
-      "unrealized": 191.25
+      "mark": 2488.75,
+      "unrealized": 188.75
     },
     "geopolitics": {
       "n": 54,
-      "cost": 59506.26,
-      "mark": 62015.16,
-      "unrealized": 2508.9
+      "cost": 57043.63,
+      "mark": 60052.61,
+      "unrealized": 3008.99
     },
     "politics": {
-      "n": 8,
-      "cost": 2127.23,
-      "mark": 1416.82,
-      "unrealized": -710.41
+      "n": 7,
+      "cost": 2119.72,
+      "mark": 1409.0,
+      "unrealized": -710.72
     },
     "sports": {
-      "n": 5,
-      "cost": 5095.3,
-      "mark": 5732.18,
-      "unrealized": 636.88
+      "n": 4,
+      "cost": 4895.31,
+      "mark": 5590.83,
+      "unrealized": 695.52
     },
     "tech": {
       "n": 1,
@@ -797,7 +797,6 @@
     "0x0bfccc4e0933c8f48da821445ed9e447659783d3fed9fa215a1a0766f7f161ec": "geopolitics",
     "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75": "politics",
     "0x1166388a24a3f2a9bb0a45956bdb205c70f0ecafb8539e277a57adf022e306be": "geopolitics",
-    "0x12ab600156edbfd74f7c342f24a7171af2e09d10ba04669f5a98a75b84e1145f": "politics",
     "0x12c5b5e4701f172a6045b97eda70f0897aaf6adf566e6f0dc722996ac80b8b81": "geopolitics",
     "0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8": "geopolitics",
     "0x1779552bade1ad85d35b2e5128136ea04602f26e2b67b7e1b6f9ec46ea8811d3": "geopolitics",
@@ -821,7 +820,6 @@
     "0x544545e36d64d4b261bc1e6021bd93363ca1ef5f0e9a30c739110da921115fea": "politics",
     "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846": "geopolitics",
     "0x5fa99b99649ea2468300c6ba3a57f5889afb65ec17b753cfefef2a653c0c2907": "geopolitics",
-    "0x5ff20b6ea51a62cc0e8775b36d704e392f115f86748c5b83789e4a6cb1d99a18": "sports",
     "0x6189539ff1b08bc4052607d89921663ca0de0f0cd70b79c9993d7f9f3211ec3e": "geopolitics",
     "0x637a2423461f5b531fef314e1e14982b80819de217e32f4f96653caa8af2c47a": "geopolitics",
     "0x69f5fada6e9083e7e2e4065d16454019a018aa7db8f0461c5695b842d3d29ab5": "commodities",
@@ -874,7 +872,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 660,
+      "events": 663,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2175,10 +2173,13 @@
     ["sports","2026-12-06","s",3042.76,376.07,1,0.89,"Texas vs. Georgia","Georgia",null],
     ["macro","2026-12-09","s",16306.92,49.07,1,0.997,"Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?","No","Fed Decision in December?"],
     ["macro","2026-12-09","s",13160.61,1364.89,1,0.906,"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?","Yes","Fed Decision in December?"],
-    ["geopolitics","2026-12-10","e",3039.8,-39.51,0,0.3715,"Will David Lisnard win the 2027 French presidential election?","Yes","Next French Presidential Election"],
     ["geopolitics","2026-12-10","s",24865.11,272.89,1,0.9891,"Will Gadi Eizenkot be the next Prime Minister of Israel?","Yes","Prime Minister of Israel after the next election?"],
-    ["politics","2026-12-10","e",2216.84,14.51,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
     ["tech","2026-12-10","s",388.94,12.67,1,0.9684,"Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?","Yes","NVIDIA (NVDA) files its Q3 10-Q by...?"],
-    ["politics","2026-12-12","s",421.95,23.05,1,0.9482,"Will Tina Kotek underperform Kamala in Oregon?","Yes","Which Dems will underperform Kamala?"]
+    ["politics","2026-12-12","s",421.95,23.05,1,0.9482,"Will Tina Kotek underperform Kamala in Oregon?","Yes","Which Dems will underperform Kamala?"],
+    ["geopolitics","2026-12-13","e",5510.35,-13.97,0,0.3715,"Will David Lisnard win the 2027 French presidential election?","Yes","Next French Presidential Election"],
+    ["politics","2026-12-13","s",2.3,0.26,1,0.8972,"Will the Republican Party win the LA-06 House seat?","Yes","LA-06 House Election Winner"],
+    ["politics","2026-12-13","e",2222.76,14.58,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
+    ["sports","2026-12-13","s",4.87,0.14,1,0.9724,"Bears vs. Dolphins","Bears",null],
+    ["sports","2026-12-13","s",201.11,-201.11,0,0.2011,"Titans vs. Lions","Titans",null]
   ]
 }
