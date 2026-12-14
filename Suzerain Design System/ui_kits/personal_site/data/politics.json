@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-26",
+  "updated": "2026-12-14",
   "note": "Sympathies, not projections.",
   "_schema": {
     "key": "match a feature by name (as spelled in geo-world.json / geo-us.json) or by its numeric id",
@@ -76,6 +76,18 @@
           "pick": "TOP",
           "enthusiasm": "qualified",
           "logged": "2026-08-15"
+        }
+      ]
+    },
+    "Nigeria": {
+      "races": [
+        {
+          "office": "president",
+          "next": "2027-01-16",
+          "pick": "none",
+          "enthusiasm": "tactical",
+          "note": "Skipped — no endorsement made.",
+          "logged": "2026-12-14"
         }
       ]
     },
