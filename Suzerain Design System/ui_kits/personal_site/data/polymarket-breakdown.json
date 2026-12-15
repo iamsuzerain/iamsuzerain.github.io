@@ -11,7 +11,7 @@
     "https://data-api.polymarket.com/v2/positions"
   ],
   "totals": {
-    "trading": 117955,
+    "trading": 118018,
     "fees": 3582,
     "uma": 0,
     "sponsored": 0,
@@ -26,7 +26,7 @@
     "positions": 72501,
     "cash": 28124,
     "nav": 100625,
-    "cashBasis": "DERIVED: 2026-12-14 cash plus 2 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
+    "cashBasis": "DERIVED: 2026-12-15 cash plus 0 activity events; no public endpoint reports the USDC balance, and a transfer does NOT appear in the feed - state it in data/polymarket-cash-override.json",
     "cashCursor": 1797293451
   }
 }
