@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:00:42Z",
+  "generatedAt": "2026-12-16T02:26:35Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -748,39 +748,39 @@
   "openBook": {
     "n": 70,
     "cost": 68362.4,
-    "mark": 71884.06,
-    "unrealized": 3521.66
+    "mark": 71992.56,
+    "unrealized": 3630.16
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1452.31,
-      "unrealized": -136.19
+      "mark": 1518.13,
+      "unrealized": -70.37
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2491.25,
-      "unrealized": 191.25
+      "mark": 2490.0,
+      "unrealized": 190.0
     },
     "geopolitics": {
       "n": 54,
       "cost": 57043.63,
-      "mark": 59828.05,
-      "unrealized": 2784.43
+      "mark": 59969.7,
+      "unrealized": 2926.07
     },
     "politics": {
       "n": 7,
       "cost": 2119.72,
-      "mark": 1480.22,
-      "unrealized": -639.5
+      "mark": 1479.99,
+      "unrealized": -639.73
     },
     "sports": {
       "n": 4,
       "cost": 4895.31,
-      "mark": 6163.67,
-      "unrealized": 1268.36
+      "mark": 6066.18,
+      "unrealized": 1170.87
     },
     "tech": {
       "n": 1,
