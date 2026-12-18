@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:20:49Z",
+  "generatedAt": "2026-12-18T12:56:38Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -748,15 +748,15 @@
   "openBook": {
     "n": 70,
     "cost": 68362.4,
-    "mark": 72290.09,
-    "unrealized": 3927.69
+    "mark": 71958.91,
+    "unrealized": 3596.51
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1469.97,
-      "unrealized": -118.53
+      "mark": 1453.47,
+      "unrealized": -135.03
     },
     "culture": {
       "n": 1,
@@ -767,20 +767,20 @@
     "geopolitics": {
       "n": 54,
       "cost": 57043.63,
-      "mark": 60313.55,
-      "unrealized": 3269.93
+      "mark": 60103.13,
+      "unrealized": 3059.5
     },
     "politics": {
       "n": 7,
       "cost": 2119.72,
-      "mark": 1477.17,
-      "unrealized": -642.56
+      "mark": 1307.4,
+      "unrealized": -812.32
     },
     "sports": {
       "n": 4,
       "cost": 4895.31,
-      "mark": 6069.66,
-      "unrealized": 1174.35
+      "mark": 6135.17,
+      "unrealized": 1239.86
     },
     "tech": {
       "n": 1,
@@ -2148,12 +2148,12 @@
     ["other","2026-11-19","s",338.4,21.6,1,0.94,"Will Anthropic IPO by December 31, 2026?","Yes","Anthropic IPO by __?"],
     ["politics","2026-11-19","e",3139.69,179.82,1,0.942,"Will Hakeem Jeffries be the first Speaker of the House after the 2026 midterms?","Yes","Speaker of the House after the midterms?"],
     ["tech","2026-11-19","s",5142.61,103.22,1,0.9803,"Will Anthropic or OpenAI IPO first?","Anthropic",null],
-    ["geopolitics","2026-11-20","e",2333.96,665.74,1,0.3501,"Will Marine Le Pen win the 2027 French presidential election?","Yes","Next French Presidential Election"],
-    ["geopolitics","2026-11-20","e",3541.3,-700.57,0,0.829,"Will David Lisnard win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-20","e",2333.96,665.74,1,0.3501,"Will Marine Le Pen win the 2027 French presidential election?","Yes","French Presidential Election Winner"],
+    ["geopolitics","2026-11-20","e",3541.3,-700.57,0,0.829,"Will David Lisnard win the 2027 French presidential election?","No","French Presidential Election Winner"],
     ["sports","2026-11-22","e",927.42,-4.94,0,0.8912,"Maryland vs. USC","USC",null],
     ["sports","2026-11-22","s",950.61,116.1,1,0.8912,"Maryland vs. USC","USC",null],
     ["tech","2026-11-23","s",4078.65,-4078.65,0,0.946,"Will Jensen Huang rejoin NVIDIA by November 30, 2026?","No","Jensen Huang rejoins NVIDIA by...?"],
-    ["geopolitics","2026-11-24","e",8657.57,-529.82,0,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","Next French Presidential Election"],
+    ["geopolitics","2026-11-24","e",8657.57,-529.82,0,0.8523,"Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?","No","French Presidential Election Winner"],
     ["politics","2026-11-24","s",27.76,3.08,1,0.9,"Will the Republican Party candidate win the 2026 NC-03 House election by 18% or more?","No","NC-03 House Election Margin of Victory"],
     ["politics","2026-11-24","s",49.71,6.29,1,0.8877,"Will Peggy Flanagan run ahead of Amy Klobuchar?","No","Peggy Flanagan runs behind Amy Klobuchar by...?"],
     ["politics","2026-11-24","e",18599.69,871.07,1,0.8072,"Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?","Yes","Next Prime Minister of Spain?"],
@@ -2176,7 +2176,7 @@
     ["geopolitics","2026-12-10","s",24865.11,272.89,1,0.9891,"Will Gadi Eizenkot be the next Prime Minister of Israel?","Yes","Prime Minister of Israel after the next election?"],
     ["tech","2026-12-10","s",388.94,12.67,1,0.9684,"Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?","Yes","NVIDIA (NVDA) files its Q3 10-Q by...?"],
     ["politics","2026-12-12","s",421.95,23.05,1,0.9482,"Will Tina Kotek underperform Kamala in Oregon?","Yes","Which Dems will underperform Kamala?"],
-    ["geopolitics","2026-12-13","e",5510.35,-13.97,0,0.3715,"Will David Lisnard win the 2027 French presidential election?","Yes","Next French Presidential Election"],
+    ["geopolitics","2026-12-13","e",5510.35,-13.97,0,0.3715,"Will David Lisnard win the 2027 French presidential election?","Yes","French Presidential Election Winner"],
     ["politics","2026-12-13","s",2.3,0.26,1,0.8972,"Will the Republican Party win the LA-06 House seat?","Yes","LA-06 House Election Winner"],
     ["politics","2026-12-13","e",2222.76,14.58,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
     ["sports","2026-12-13","s",4.87,0.14,1,0.9724,"Bears vs. Dolphins","Bears",null],
