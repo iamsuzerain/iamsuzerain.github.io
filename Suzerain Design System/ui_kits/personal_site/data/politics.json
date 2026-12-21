@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "note": "Sympathies, not projections.",
   "_schema": {
     "key": "match a feature by name (as spelled in geo-world.json / geo-us.json) or by its numeric id",
@@ -34,6 +34,17 @@
           "pick": "Gyurov",
           "enthusiasm": "qualified",
           "logged": "2026-08-26"
+        }
+      ]
+    },
+    "Estonia": {
+      "races": [
+        {
+          "office": "parliament",
+          "next": "2027-03-07",
+          "pick": "Reform",
+          "enthusiasm": "qualified",
+          "logged": "2026-12-21"
         }
       ]
     },
