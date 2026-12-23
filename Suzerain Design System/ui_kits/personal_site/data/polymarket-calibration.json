@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:16:27Z",
+  "generatedAt": "2026-12-23T13:58:43Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -62,8 +62,8 @@
       "wins": 226,
       "pushes": 10,
       "hitRate": 0.6439,
-      "volume": 1978688.51,
-      "realizedPnl": -90312.13,
+      "volume": 1979128.2,
+      "realizedPnl": -90306.63,
       "roi": -0.0456
     }
   },
@@ -379,10 +379,10 @@
         "pushes": 2,
         "winRate": 0.5526,
         "avgImplied": 0.8515,
-        "volume": 334268.74,
-        "realizedPnl": -22872.21,
-        "grossPnl": 44652.07,
-        "winRateByVolume": 0.4635,
+        "volume": 334708.43,
+        "realizedPnl": -22866.71,
+        "grossPnl": 44657.57,
+        "winRateByVolume": 0.4642,
         "wilsonLo": 0.441,
         "wilsonHi": 0.6592
       },
@@ -651,8 +651,8 @@
     "politics": {
       "combined": {
         "n": 328,
-        "volume": 1923278.22,
-        "realizedPnl": 54539.11,
+        "volume": 1923717.91,
+        "realizedPnl": 54544.61,
         "roi": 0.0284,
         "hitRate": 0.8488,
         "avgImplied": 0.852,
@@ -671,8 +671,8 @@
       },
       "exit": {
         "n": 94,
-        "volume": 372162.0,
-        "realizedPnl": -9385.35,
+        "volume": 372601.69,
+        "realizedPnl": -9379.85,
         "roi": -0.0252,
         "hitRate": 0.6333,
         "avgImplied": 0.7355,
@@ -746,47 +746,47 @@
     }
   },
   "openBook": {
-    "n": 74,
-    "cost": 97852.49,
-    "mark": 101331.63,
-    "unrealized": 3479.14
+    "n": 73,
+    "cost": 97412.8,
+    "mark": 101073.91,
+    "unrealized": 3661.11
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1415.02,
-      "unrealized": -173.48
+      "mark": 1459.9,
+      "unrealized": -128.6
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2493.75,
-      "unrealized": 193.75
+      "mark": 2487.5,
+      "unrealized": 187.5
     },
     "geopolitics": {
       "n": 59,
       "cost": 86542.51,
-      "mark": 89076.33,
-      "unrealized": 2533.82
+      "mark": 89188.73,
+      "unrealized": 2646.22
     },
     "politics": {
-      "n": 7,
-      "cost": 2115.77,
-      "mark": 1359.38,
-      "unrealized": -756.39
+      "n": 6,
+      "cost": 1676.08,
+      "mark": 911.03,
+      "unrealized": -765.06
     },
     "sports": {
       "n": 3,
       "cost": 4890.47,
-      "mark": 6516.7,
-      "unrealized": 1626.23
+      "mark": 6556.07,
+      "unrealized": 1665.6
     },
     "tech": {
       "n": 1,
       "cost": 415.24,
-      "mark": 470.45,
-      "unrealized": 55.21
+      "mark": 470.68,
+      "unrealized": 55.44
     }
   },
   "openCategories": {
@@ -803,7 +803,6 @@
     "0x1779552bade1ad85d35b2e5128136ea04602f26e2b67b7e1b6f9ec46ea8811d3": "geopolitics",
     "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d": "geopolitics",
     "0x21998f9e135ed2dfb94eec918ca706de7dcd4f9135707a1e199776b75f534994": "geopolitics",
-    "0x22a05e0e5db73ae5a554eccc37a35e81e258edf487dec05e60bd0aba7e8cadac": "politics",
     "0x2859bb44f6c8feac18494db286c2a8b55d9e7394a8366bc8c58cfde353e41c90": "geopolitics",
     "0x290b3a5826b17e48ae7166b188767d95df5a9ed0b69fda116d98d0d27d753281": "geopolitics",
     "0x2bf80d93be42dac6c1b03298b5ec329a4b9f87b689c7892d544d1029f3a0caf0": "geopolitics",
@@ -876,7 +875,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 666,
+      "events": 667,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2187,7 +2186,7 @@
     ["sports","2026-12-20","s",8.27,2.48,1,0.7691,"Texas Tech vs. Miami (FL)","Miami (FL)",null],
     ["sports","2026-12-20","s",29463.53,169.92,1,0.9943,"Boise State vs. Texas","Texas",null],
     ["geopolitics","2026-12-21","e",53423.74,-4167.58,0,0.8663,"Will the U.S. invade Iran before 2027?","No",null],
-    ["politics","2026-12-21","e",2226.71,14.63,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
-    ["sports","2026-12-22","s",4.84,0.66,1,0.88,"Will the Las Vegas Raiders make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"]
+    ["sports","2026-12-22","s",4.84,0.66,1,0.88,"Will the Las Vegas Raiders make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"],
+    ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"]
   ]
 }
