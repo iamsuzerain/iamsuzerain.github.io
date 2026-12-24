@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:58:43Z",
+  "generatedAt": "2026-12-24T14:01:37Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,16 +45,16 @@
   },
   "headline": {
     "settlement": {
-      "n": 924,
-      "wins": 843,
+      "n": 925,
+      "wins": 844,
       "pushes": 0,
-      "hitRate": 0.9123,
-      "volume": 5480369.22,
-      "realizedPnl": 155724.85,
+      "hitRate": 0.9124,
+      "volume": 5480822.29,
+      "realizedPnl": 155752.33,
       "roi": 0.0284,
       "brier": 0.0459,
-      "avgImplied": 0.8884,
-      "edge": 0.0239,
+      "avgImplied": 0.8885,
+      "edge": 0.024,
       "calibrationError": 0.0295
     },
     "exit": {
@@ -207,17 +207,17 @@
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 175,
-        "wins": 168,
+        "n": 176,
+        "wins": 169,
         "pushes": 0,
-        "winRate": 0.96,
-        "avgImplied": 0.9274,
-        "volume": 853576.23,
-        "realizedPnl": 22385.97,
-        "grossPnl": 98790.87,
-        "winRateByVolume": 0.9552,
-        "wilsonLo": 0.9197,
-        "wilsonHi": 0.9805
+        "winRate": 0.9602,
+        "avgImplied": 0.9275,
+        "volume": 854029.3,
+        "realizedPnl": 22413.45,
+        "grossPnl": 98818.35,
+        "winRateByVolume": 0.9553,
+        "wilsonLo": 0.9202,
+        "wilsonHi": 0.9806
       },
       {
         "lo": 0.95,
@@ -682,23 +682,23 @@
     },
     "sports": {
       "combined": {
-        "n": 404,
-        "volume": 1287526.43,
-        "realizedPnl": 153.86,
+        "n": 405,
+        "volume": 1287979.5,
+        "realizedPnl": 181.34,
         "roi": 0.0001,
-        "hitRate": 0.8238,
-        "avgImplied": 0.8292,
-        "edge": -0.0053,
-        "top1Share": 0.1043
+        "hitRate": 0.8243,
+        "avgImplied": 0.8294,
+        "edge": -0.0052,
+        "top1Share": 0.1042
       },
       "settlement": {
-        "n": 339,
-        "volume": 1079960.69,
-        "realizedPnl": 16615.81,
+        "n": 340,
+        "volume": 1080413.76,
+        "realizedPnl": 16643.29,
         "roi": 0.0154,
-        "hitRate": 0.8791,
-        "avgImplied": 0.8487,
-        "edge": 0.0303,
+        "hitRate": 0.8794,
+        "avgImplied": 0.849,
+        "edge": 0.0304,
         "top1Share": 0.0525
       },
       "exit": {
@@ -748,39 +748,39 @@
   "openBook": {
     "n": 73,
     "cost": 97412.8,
-    "mark": 101073.91,
-    "unrealized": 3661.11
+    "mark": 101227.64,
+    "unrealized": 3814.84
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1459.9,
-      "unrealized": -128.6
+      "mark": 1526.84,
+      "unrealized": -61.66
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2487.5,
-      "unrealized": 187.5
+      "mark": 2490.0,
+      "unrealized": 190.0
     },
     "geopolitics": {
       "n": 59,
       "cost": 86542.51,
-      "mark": 89188.73,
-      "unrealized": 2646.22
+      "mark": 89263.17,
+      "unrealized": 2720.66
     },
     "politics": {
       "n": 6,
       "cost": 1676.08,
-      "mark": 911.03,
-      "unrealized": -765.06
+      "mark": 932.13,
+      "unrealized": -743.95
     },
     "sports": {
       "n": 3,
       "cost": 4890.47,
-      "mark": 6556.07,
-      "unrealized": 1665.6
+      "mark": 6544.82,
+      "unrealized": 1654.35
     },
     "tech": {
       "n": 1,
@@ -875,7 +875,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 667,
+      "events": 668,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2187,6 +2187,7 @@
     ["sports","2026-12-20","s",29463.53,169.92,1,0.9943,"Boise State vs. Texas","Texas",null],
     ["geopolitics","2026-12-21","e",53423.74,-4167.58,0,0.8663,"Will the U.S. invade Iran before 2027?","No",null],
     ["sports","2026-12-22","s",4.84,0.66,1,0.88,"Will the Las Vegas Raiders make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"],
-    ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"]
+    ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
+    ["sports","2026-12-24","s",453.07,27.48,1,0.9428,"Stanford vs. Oregon State","Stanford",null]
   ]
 }
