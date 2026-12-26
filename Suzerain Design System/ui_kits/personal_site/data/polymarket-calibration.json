@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:39:50Z",
+  "generatedAt": "2026-12-26T13:21:05Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -746,17 +746,17 @@
     }
   },
   "openBook": {
-    "n": 73,
-    "cost": 93704.25,
-    "mark": 96816.43,
-    "unrealized": 3112.18
+    "n": 74,
+    "cost": 95319.54,
+    "mark": 98513.94,
+    "unrealized": 3194.4
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1593.62,
-      "unrealized": 5.12
+      "mark": 1604.85,
+      "unrealized": 16.35
     },
     "culture": {
       "n": 1,
@@ -765,22 +765,22 @@
       "unrealized": 196.25
     },
     "geopolitics": {
-      "n": 60,
-      "cost": 86575.83,
-      "mark": 88629.37,
-      "unrealized": 2053.55
+      "n": 61,
+      "cost": 88191.12,
+      "mark": 90304.25,
+      "unrealized": 2113.13
     },
     "politics": {
       "n": 6,
       "cost": 1676.08,
-      "mark": 948.68,
-      "unrealized": -727.41
+      "mark": 962.63,
+      "unrealized": -713.46
     },
     "sports": {
       "n": 2,
       "cost": 1148.6,
-      "mark": 2677.82,
-      "unrealized": 1529.22
+      "mark": 2675.28,
+      "unrealized": 1526.68
     },
     "tech": {
       "n": 1,
@@ -804,6 +804,7 @@
     "0x1779552bade1ad85d35b2e5128136ea04602f26e2b67b7e1b6f9ec46ea8811d3": "geopolitics",
     "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d": "geopolitics",
     "0x21998f9e135ed2dfb94eec918ca706de7dcd4f9135707a1e199776b75f534994": "geopolitics",
+    "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb": "geopolitics",
     "0x2859bb44f6c8feac18494db286c2a8b55d9e7394a8366bc8c58cfde353e41c90": "geopolitics",
     "0x290b3a5826b17e48ae7166b188767d95df5a9ed0b69fda116d98d0d27d753281": "geopolitics",
     "0x2bf80d93be42dac6c1b03298b5ec329a4b9f87b689c7892d544d1029f3a0caf0": "geopolitics",
