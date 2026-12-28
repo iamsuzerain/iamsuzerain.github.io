@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:31:29Z",
+  "generatedAt": "2026-12-28T16:53:36Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,14 +45,14 @@
   },
   "headline": {
     "settlement": {
-      "n": 925,
-      "wins": 844,
+      "n": 926,
+      "wins": 845,
       "pushes": 0,
-      "hitRate": 0.9124,
-      "volume": 5480822.29,
-      "realizedPnl": 155752.33,
+      "hitRate": 0.9125,
+      "volume": 5482827.93,
+      "realizedPnl": 155824.4,
       "roi": 0.0284,
-      "brier": 0.0459,
+      "brier": 0.0458,
       "avgImplied": 0.8885,
       "edge": 0.024,
       "calibrationError": 0.0295
@@ -222,16 +222,16 @@
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 302,
-        "wins": 300,
+        "n": 303,
+        "wins": 301,
         "pushes": 0,
         "winRate": 0.9934,
         "avgImplied": 0.9716,
-        "volume": 2452883.56,
-        "realizedPnl": 65252.66,
-        "grossPnl": 67627.82,
+        "volume": 2454889.2,
+        "realizedPnl": 65324.73,
+        "grossPnl": 67699.89,
         "winRateByVolume": 0.9995,
-        "wilsonLo": 0.9762,
+        "wilsonLo": 0.9763,
         "wilsonHi": 0.9982
       },
       {
@@ -682,24 +682,24 @@
     },
     "sports": {
       "combined": {
-        "n": 406,
-        "volume": 1291721.37,
-        "realizedPnl": 697.46,
-        "roi": 0.0005,
-        "hitRate": 0.8247,
-        "avgImplied": 0.8295,
-        "edge": -0.0048,
-        "top1Share": 0.1036
+        "n": 407,
+        "volume": 1293727.01,
+        "realizedPnl": 769.53,
+        "roi": 0.0006,
+        "hitRate": 0.8251,
+        "avgImplied": 0.8299,
+        "edge": -0.0047,
+        "top1Share": 0.1035
       },
       "settlement": {
-        "n": 340,
-        "volume": 1080413.76,
-        "realizedPnl": 16643.29,
+        "n": 341,
+        "volume": 1082419.4,
+        "realizedPnl": 16715.36,
         "roi": 0.0154,
-        "hitRate": 0.8794,
-        "avgImplied": 0.849,
+        "hitRate": 0.8798,
+        "avgImplied": 0.8493,
         "edge": 0.0304,
-        "top1Share": 0.0525
+        "top1Share": 0.0524
       },
       "exit": {
         "n": 66,
@@ -748,39 +748,39 @@
   "openBook": {
     "n": 74,
     "cost": 96178.5,
-    "mark": 99954.55,
-    "unrealized": 3776.05
+    "mark": 99962.49,
+    "unrealized": 3783.99
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1666.16,
-      "unrealized": 77.66
+      "mark": 1604.85,
+      "unrealized": 16.35
     },
     "culture": {
       "n": 1,
       "cost": 2300.0,
-      "mark": 2496.25,
-      "unrealized": 196.25
+      "mark": 2498.75,
+      "unrealized": 198.75
     },
     "geopolitics": {
       "n": 61,
       "cost": 89050.08,
-      "mark": 91804.97,
-      "unrealized": 2754.89
+      "mark": 91883.69,
+      "unrealized": 2833.62
     },
     "politics": {
       "n": 6,
       "cost": 1676.08,
-      "mark": 919.13,
-      "unrealized": -756.95
+      "mark": 922.26,
+      "unrealized": -753.82
     },
     "sports": {
       "n": 2,
       "cost": 1148.6,
-      "mark": 2596.89,
-      "unrealized": 1448.29
+      "mark": 2581.77,
+      "unrealized": 1433.17
     },
     "tech": {
       "n": 1,
@@ -876,7 +876,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 668,
+      "events": 669,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2190,6 +2190,7 @@
     ["sports","2026-12-22","s",4.84,0.66,1,0.88,"Will the Las Vegas Raiders make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"],
     ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
     ["sports","2026-12-24","s",453.07,27.48,1,0.9428,"Stanford vs. Oregon State","Stanford",null],
-    ["sports","2026-12-25","e",3741.87,516.12,1,0.87,"Will the Detroit Lions make the 2027 NFL Playoffs?","Yes","Pro Football: Team to Make Postseason"]
+    ["sports","2026-12-25","e",3741.87,516.12,1,0.87,"Will the Detroit Lions make the 2027 NFL Playoffs?","Yes","Pro Football: Team to Make Postseason"],
+    ["sports","2026-12-28","s",2005.64,72.07,1,0.9653,"Jaguars vs. Cowboys: O/U 32.5","Over","Jaguars vs. Cowboys"]
   ]
 }
