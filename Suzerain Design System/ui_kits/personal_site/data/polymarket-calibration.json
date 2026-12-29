@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:53:36Z",
+  "generatedAt": "2026-12-29T06:01:26Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,17 +45,17 @@
   },
   "headline": {
     "settlement": {
-      "n": 926,
-      "wins": 845,
+      "n": 928,
+      "wins": 847,
       "pushes": 0,
-      "hitRate": 0.9125,
-      "volume": 5482827.93,
-      "realizedPnl": 155824.4,
+      "hitRate": 0.9127,
+      "volume": 5483660.78,
+      "realizedPnl": 155954.6,
       "roi": 0.0284,
       "brier": 0.0458,
       "avgImplied": 0.8885,
-      "edge": 0.024,
-      "calibrationError": 0.0295
+      "edge": 0.0242,
+      "calibrationError": 0.0297
     },
     "exit": {
       "n": 362,
@@ -192,32 +192,32 @@
       {
         "lo": 0.8,
         "hi": 0.9,
-        "n": 85,
-        "wins": 75,
+        "n": 86,
+        "wins": 76,
         "pushes": 0,
-        "winRate": 0.8824,
-        "avgImplied": 0.8589,
-        "volume": 281208.08,
-        "realizedPnl": -56956.21,
-        "grossPnl": 115594.35,
-        "winRateByVolume": 0.6932,
-        "wilsonLo": 0.7968,
-        "wilsonHi": 0.9348
+        "winRate": 0.8837,
+        "avgImplied": 0.8588,
+        "volume": 281803.23,
+        "realizedPnl": -56845.65,
+        "grossPnl": 115704.91,
+        "winRateByVolume": 0.6938,
+        "wilsonLo": 0.799,
+        "wilsonHi": 0.9356
       },
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 176,
-        "wins": 169,
+        "n": 177,
+        "wins": 170,
         "pushes": 0,
-        "winRate": 0.9602,
+        "winRate": 0.9605,
         "avgImplied": 0.9275,
-        "volume": 854029.3,
-        "realizedPnl": 22413.45,
-        "grossPnl": 98818.35,
+        "volume": 854267.0,
+        "realizedPnl": 22433.09,
+        "grossPnl": 98837.99,
         "winRateByVolume": 0.9553,
-        "wilsonLo": 0.9202,
-        "wilsonHi": 0.9806
+        "wilsonLo": 0.9206,
+        "wilsonHi": 0.9807
       },
       {
         "lo": 0.95,
@@ -682,24 +682,24 @@
     },
     "sports": {
       "combined": {
-        "n": 407,
-        "volume": 1293727.01,
-        "realizedPnl": 769.53,
-        "roi": 0.0006,
-        "hitRate": 0.8251,
-        "avgImplied": 0.8299,
-        "edge": -0.0047,
-        "top1Share": 0.1035
+        "n": 409,
+        "volume": 1294559.86,
+        "realizedPnl": 899.73,
+        "roi": 0.0007,
+        "hitRate": 0.826,
+        "avgImplied": 0.8301,
+        "edge": -0.0041,
+        "top1Share": 0.1033
       },
       "settlement": {
-        "n": 341,
-        "volume": 1082419.4,
-        "realizedPnl": 16715.36,
-        "roi": 0.0154,
-        "hitRate": 0.8798,
-        "avgImplied": 0.8493,
-        "edge": 0.0304,
-        "top1Share": 0.0524
+        "n": 343,
+        "volume": 1083252.25,
+        "realizedPnl": 16845.56,
+        "roi": 0.0156,
+        "hitRate": 0.8805,
+        "avgImplied": 0.8495,
+        "edge": 0.0309,
+        "top1Share": 0.0522
       },
       "exit": {
         "n": 66,
@@ -746,17 +746,17 @@
     }
   },
   "openBook": {
-    "n": 74,
-    "cost": 96178.5,
-    "mark": 99962.49,
-    "unrealized": 3783.99
+    "n": 75,
+    "cost": 97649.62,
+    "mark": 101197.96,
+    "unrealized": 3548.34
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1604.85,
-      "unrealized": 16.35
+      "mark": 1610.41,
+      "unrealized": 21.91
     },
     "culture": {
       "n": 1,
@@ -765,22 +765,22 @@
       "unrealized": 198.75
     },
     "geopolitics": {
-      "n": 61,
-      "cost": 89050.08,
-      "mark": 91883.69,
-      "unrealized": 2833.62
+      "n": 62,
+      "cost": 90521.2,
+      "mark": 93107.37,
+      "unrealized": 2586.17
     },
     "politics": {
       "n": 6,
       "cost": 1676.08,
-      "mark": 922.26,
-      "unrealized": -753.82
+      "mark": 920.51,
+      "unrealized": -755.57
     },
     "sports": {
       "n": 2,
       "cost": 1148.6,
-      "mark": 2581.77,
-      "unrealized": 1433.17
+      "mark": 2589.77,
+      "unrealized": 1441.17
     },
     "tech": {
       "n": 1,
@@ -803,6 +803,7 @@
     "0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8": "geopolitics",
     "0x1779552bade1ad85d35b2e5128136ea04602f26e2b67b7e1b6f9ec46ea8811d3": "geopolitics",
     "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d": "geopolitics",
+    "0x1fa24fd286372c6889fe66b5f341c817c5bbca15ee59c01f6940bd9874e6c532": "geopolitics",
     "0x21998f9e135ed2dfb94eec918ca706de7dcd4f9135707a1e199776b75f534994": "geopolitics",
     "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb": "geopolitics",
     "0x2859bb44f6c8feac18494db286c2a8b55d9e7394a8366bc8c58cfde353e41c90": "geopolitics",
@@ -876,7 +877,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 669,
+      "events": 670,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2191,6 +2192,8 @@
     ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
     ["sports","2026-12-24","s",453.07,27.48,1,0.9428,"Stanford vs. Oregon State","Stanford",null],
     ["sports","2026-12-25","e",3741.87,516.12,1,0.87,"Will the Detroit Lions make the 2027 NFL Playoffs?","Yes","Pro Football: Team to Make Postseason"],
-    ["sports","2026-12-28","s",2005.64,72.07,1,0.9653,"Jaguars vs. Cowboys: O/U 32.5","Over","Jaguars vs. Cowboys"]
+    ["sports","2026-12-28","s",2005.64,72.07,1,0.9653,"Jaguars vs. Cowboys: O/U 32.5","Over","Jaguars vs. Cowboys"],
+    ["sports","2026-12-29","s",237.7,19.64,1,0.9237,"Giants vs. Lions","Lions",null],
+    ["sports","2026-12-29","s",595.15,110.56,1,0.8433,"Giants vs. Lions: O/U 64.5","Under","Giants vs. Lions"]
   ]
 }
