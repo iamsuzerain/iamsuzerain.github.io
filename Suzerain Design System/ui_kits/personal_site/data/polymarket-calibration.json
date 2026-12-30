@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:10:28Z",
+  "generatedAt": "2026-12-30T06:01:19Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,26 +45,26 @@
   },
   "headline": {
     "settlement": {
-      "n": 928,
-      "wins": 847,
+      "n": 929,
+      "wins": 848,
       "pushes": 0,
-      "hitRate": 0.9127,
-      "volume": 5483660.78,
-      "realizedPnl": 155954.6,
-      "roi": 0.0284,
-      "brier": 0.0458,
-      "avgImplied": 0.8885,
+      "hitRate": 0.9128,
+      "volume": 5486259.26,
+      "realizedPnl": 156091.36,
+      "roi": 0.0285,
+      "brier": 0.0457,
+      "avgImplied": 0.8886,
       "edge": 0.0242,
       "calibrationError": 0.0297
     },
     "exit": {
-      "n": 362,
-      "wins": 227,
+      "n": 363,
+      "wins": 228,
       "pushes": 10,
-      "hitRate": 0.6449,
-      "volume": 1982870.07,
-      "realizedPnl": -89790.51,
-      "roi": -0.0453
+      "hitRate": 0.6459,
+      "volume": 2028937.09,
+      "realizedPnl": -83344.59,
+      "roi": -0.0411
     }
   },
   "buckets": {
@@ -222,14 +222,14 @@
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 303,
-        "wins": 301,
+        "n": 304,
+        "wins": 302,
         "pushes": 0,
         "winRate": 0.9934,
-        "avgImplied": 0.9716,
-        "volume": 2454889.2,
-        "realizedPnl": 65324.73,
-        "grossPnl": 67699.89,
+        "avgImplied": 0.9715,
+        "volume": 2457487.68,
+        "realizedPnl": 65461.49,
+        "grossPnl": 67836.65,
         "winRateByVolume": 0.9995,
         "wilsonLo": 0.9763,
         "wilsonHi": 0.9982
@@ -375,16 +375,16 @@
         "lo": 0.8,
         "hi": 0.9,
         "n": 79,
-        "wins": 43,
+        "wins": 44,
         "pushes": 2,
-        "winRate": 0.5584,
+        "winRate": 0.5714,
         "avgImplied": 0.8517,
-        "volume": 338450.3,
-        "realizedPnl": -22350.59,
-        "grossPnl": 45173.69,
-        "winRateByVolume": 0.4701,
-        "wilsonLo": 0.4474,
-        "wilsonHi": 0.6639
+        "volume": 381918.84,
+        "realizedPnl": -15740.56,
+        "grossPnl": 43448.56,
+        "winRateByVolume": 0.6703,
+        "wilsonLo": 0.4601,
+        "wilsonHi": 0.676
       },
       {
         "lo": 0.9,
@@ -404,17 +404,17 @@
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 79,
+        "n": 80,
         "wins": 58,
         "pushes": 0,
-        "winRate": 0.7342,
-        "avgImplied": 0.9676,
-        "volume": 650219.73,
-        "realizedPnl": -47563.95,
-        "grossPnl": 62252.17,
-        "winRateByVolume": 0.6312,
-        "wilsonLo": 0.6276,
-        "wilsonHi": 0.8191
+        "winRate": 0.725,
+        "avgImplied": 0.9673,
+        "volume": 652818.21,
+        "realizedPnl": -47728.06,
+        "grossPnl": 62416.28,
+        "winRateByVolume": 0.6287,
+        "wilsonLo": 0.6186,
+        "wilsonHi": 0.8108
       },
       {
         "lo": 0.99,
@@ -565,13 +565,13 @@
     "geopolitics": {
       "combined": {
         "n": 263,
-        "volume": 2104539.14,
-        "realizedPnl": 54145.5,
-        "roi": 0.0257,
-        "hitRate": 0.8417,
+        "volume": 2148007.68,
+        "realizedPnl": 60755.53,
+        "roi": 0.0283,
+        "hitRate": 0.8456,
         "avgImplied": 0.8613,
-        "edge": -0.0196,
-        "top1Share": 0.1734
+        "edge": -0.0157,
+        "top1Share": 0.1752
       },
       "settlement": {
         "n": 160,
@@ -585,13 +585,13 @@
       },
       "exit": {
         "n": 103,
-        "volume": 743714.47,
-        "realizedPnl": -4294.87,
-        "roi": -0.0058,
-        "hitRate": 0.6869,
+        "volume": 787183.01,
+        "realizedPnl": 2315.16,
+        "roi": 0.0029,
+        "hitRate": 0.697,
         "avgImplied": 0.774,
-        "edge": -0.0871,
-        "top1Share": 0.1841
+        "edge": -0.077,
+        "top1Share": 0.1882
       }
     },
     "macro": {
@@ -682,34 +682,34 @@
     },
     "sports": {
       "combined": {
-        "n": 409,
-        "volume": 1294559.86,
-        "realizedPnl": 899.73,
+        "n": 411,
+        "volume": 1299756.82,
+        "realizedPnl": 872.38,
         "roi": 0.0007,
-        "hitRate": 0.826,
-        "avgImplied": 0.8301,
-        "edge": -0.0041,
-        "top1Share": 0.1033
+        "hitRate": 0.8244,
+        "avgImplied": 0.8307,
+        "edge": -0.0063,
+        "top1Share": 0.1029
       },
       "settlement": {
-        "n": 343,
-        "volume": 1083252.25,
-        "realizedPnl": 16845.56,
+        "n": 344,
+        "volume": 1085850.73,
+        "realizedPnl": 16982.32,
         "roi": 0.0156,
-        "hitRate": 0.8805,
-        "avgImplied": 0.8495,
-        "edge": 0.0309,
-        "top1Share": 0.0522
+        "hitRate": 0.8808,
+        "avgImplied": 0.8498,
+        "edge": 0.031,
+        "top1Share": 0.052
       },
       "exit": {
-        "n": 66,
-        "volume": 211307.61,
-        "realizedPnl": -15945.83,
-        "roi": -0.0755,
-        "hitRate": 0.5385,
-        "avgImplied": 0.7293,
-        "edge": -0.1908,
-        "top1Share": 0.2127
+        "n": 67,
+        "volume": 213906.09,
+        "realizedPnl": -16109.94,
+        "roi": -0.0753,
+        "hitRate": 0.5303,
+        "avgImplied": 0.7326,
+        "edge": -0.2023,
+        "top1Share": 0.2118
       }
     },
     "tech": {
@@ -747,16 +747,16 @@
   },
   "openBook": {
     "n": 75,
-    "cost": 97649.62,
-    "mark": 101473.8,
-    "unrealized": 3824.17
+    "cost": 73973.45,
+    "mark": 76341.34,
+    "unrealized": 2367.88
   },
   "openByCategory": {
     "commodities": {
       "n": 3,
       "cost": 1588.5,
-      "mark": 1621.76,
-      "unrealized": 33.26
+      "mark": 1560.53,
+      "unrealized": -27.97
     },
     "culture": {
       "n": 1,
@@ -766,21 +766,21 @@
     },
     "geopolitics": {
       "n": 62,
-      "cost": 90521.2,
-      "mark": 93379.35,
-      "unrealized": 2858.15
+      "cost": 66845.03,
+      "mark": 68324.41,
+      "unrealized": 1479.38
     },
     "politics": {
       "n": 6,
       "cost": 1676.08,
-      "mark": 913.29,
-      "unrealized": -762.8
+      "mark": 906.98,
+      "unrealized": -769.11
     },
     "sports": {
       "n": 2,
       "cost": 1148.6,
-      "mark": 2589.02,
-      "unrealized": 1440.42
+      "mark": 2579.04,
+      "unrealized": 1430.44
     },
     "tech": {
       "n": 1,
@@ -811,6 +811,7 @@
     "0x2bf80d93be42dac6c1b03298b5ec329a4b9f87b689c7892d544d1029f3a0caf0": "geopolitics",
     "0x34ed4ad7a7825f168e1084f53e8f60a161579d783b2740e50aa52f710925a136": "geopolitics",
     "0x369bee1b41b43b0020cd546f49a766db25e9a02ae6dc22a52ed459f13f4ca8d6": "culture",
+    "0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607": "geopolitics",
     "0x3a8209fbd45fef3be23fb3480eb1c961c85f7bdd07d4a3391f5949252156c594": "geopolitics",
     "0x43c54fb7614a8c1b867e9f310a9d071c97417bf180230b09b863c8605dc3f234": "geopolitics",
     "0x467ec6d5202bc4823b4bf3231ba337c5da1ae2d698c2134808c036da6155e7dd": "geopolitics",
@@ -826,6 +827,7 @@
     "0x5fa99b99649ea2468300c6ba3a57f5889afb65ec17b753cfefef2a653c0c2907": "geopolitics",
     "0x6189539ff1b08bc4052607d89921663ca0de0f0cd70b79c9993d7f9f3211ec3e": "geopolitics",
     "0x637a2423461f5b531fef314e1e14982b80819de217e32f4f96653caa8af2c47a": "geopolitics",
+    "0x656235664464bcadcc586acb871051dadb7c7343b7e805a5eccc02815e20d7df": "geopolitics",
     "0x69f5fada6e9083e7e2e4065d16454019a018aa7db8f0461c5695b842d3d29ab5": "commodities",
     "0x6ad63235931f80951a48f2338956dea7bb70c97f99a7bd03f5f501d6e4673842": "geopolitics",
     "0x6ccebbc57547f8b777aa4ef70a452bb5034055d183131a9b6db47fd8d0777921": "geopolitics",
@@ -859,7 +861,6 @@
     "0xdd46ac5772674cc705a65ac547a6129988a6726ba579cf8c7d758a1c35195ba3": "geopolitics",
     "0xdefabbab738f02bc5f4befcf69dfe63657b0029b76a63704fa17ad823f43af72": "geopolitics",
     "0xf273da5c76e0116c0ec63787453b54d74f0c182256dff4ed2f27f08b14048f7c": "geopolitics",
-    "0xf294fb8fac5d6ebdfb04b92e543341ed6692b71b8c8d01c045c1ee22728b5115": "geopolitics",
     "0xf39142681d979d4987625065e294cac48bc92ad92356b18f28d57a3fd3f0a316": "geopolitics",
     "0xf887472a2ac013ef61840034321aa5b46de87ac093ee77ecafca477fdbaadd45": "geopolitics",
     "0xf9f40504425133cce159883ca3eaf376a815ab1ae763086ae8e4a3f5eacea479": "geopolitics",
@@ -2187,13 +2188,15 @@
     ["sports","2026-12-19","s",29165.04,298.53,1,0.9899,"Indiana vs. BYU","BYU",null],
     ["sports","2026-12-20","s",8.27,2.48,1,0.7691,"Texas Tech vs. Miami (FL)","Miami (FL)",null],
     ["sports","2026-12-20","s",29463.53,169.92,1,0.9943,"Boise State vs. Texas","Texas",null],
-    ["geopolitics","2026-12-21","e",53423.74,-4167.58,0,0.8663,"Will the U.S. invade Iran before 2027?","No",null],
     ["sports","2026-12-22","s",4.84,0.66,1,0.88,"Will the Las Vegas Raiders make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"],
     ["politics","2026-12-23","e",2666.4,20.13,1,0.8,"Lindsay Clancy convicted of murder by December 31, 2027?","No","Lindsay Clancy convicted of murder by...?"],
     ["sports","2026-12-24","s",453.07,27.48,1,0.9428,"Stanford vs. Oregon State","Stanford",null],
     ["sports","2026-12-25","e",3741.87,516.12,1,0.87,"Will the Detroit Lions make the 2027 NFL Playoffs?","Yes","Pro Football: Team to Make Postseason"],
     ["sports","2026-12-28","s",2005.64,72.07,1,0.9653,"Jaguars vs. Cowboys: O/U 32.5","Over","Jaguars vs. Cowboys"],
+    ["geopolitics","2026-12-29","e",96892.28,2442.45,1,0.8663,"Will the U.S. invade Iran before 2027?","No",null],
     ["sports","2026-12-29","s",237.7,19.64,1,0.9237,"Giants vs. Lions","Lions",null],
-    ["sports","2026-12-29","s",595.15,110.56,1,0.8433,"Giants vs. Lions: O/U 64.5","Under","Giants vs. Lions"]
+    ["sports","2026-12-29","s",595.15,110.56,1,0.8433,"Giants vs. Lions: O/U 64.5","Under","Giants vs. Lions"],
+    ["sports","2026-12-30","e",2598.48,-164.11,0,0.95,"Heat vs. Mavericks","Mavericks",null],
+    ["sports","2026-12-30","s",2598.48,136.76,1,0.95,"Heat vs. Mavericks","Mavericks",null]
   ]
 }
