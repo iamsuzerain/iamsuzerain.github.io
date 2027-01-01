@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:00:58Z",
+  "generatedAt": "2027-01-01T14:48:00Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -1793,6 +1793,11 @@
     {
       "d": "2026-12-31",
       "nav": 102918.0,
+      "src": "recorded"
+    },
+    {
+      "d": "2027-01-01",
+      "nav": 103322.0,
       "src": "recorded"
     }
   ]
