@@ -17,6 +17,11 @@
     "tag": "i'm here to write the future.",
     "log": [
       {
+        "date": "2026-12-31",
+        "body": "November and December were stressful, and the dumbest part is that most of it was self-inflicted. The Q4 headline number looks okay, essentially flat on the quarter with SPX down 5% and QQQ down 10%, but I went from a really sick looking Sharpe on the year to mediocre after the November rollercoaster.",
+        "slug": "headlines-lie"
+      },
+      {
         "date": "2026-10-31",
         "body": "Smaller /ZQ arb for about 3k. Traded SPX well (+23k) while long-term tech and gold longs gave back 12k. Selling Israel positions at a discount to roll into the House while Dems ran from 91.5c to 94c.",
         "slug": "october-update"

@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "slug": "headlines-lie",
+      "title": "Headlines Lie",
+      "date": "2026-12-31",
+      "summary": "November and December were stressful, and the dumbest part is that most of it was self-inflicted. The Q4 headline number looks okay, essentially flat on the quarter with SPX down 5% and QQQ down 10%, but I went from a really sick looking Sharpe on the year to mediocre after the November rollercoaster."
+    },
+    {
       "slug": "october-update",
       "title": "October Update",
       "date": "2026-10-31",
