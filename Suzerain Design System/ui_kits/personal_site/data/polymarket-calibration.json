@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:01:37Z",
+  "generatedAt": "2027-01-02T13:51:56Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -748,27 +748,27 @@
   "openBook": {
     "n": 60,
     "cost": 37219.41,
-    "mark": 38928.2,
-    "unrealized": 1708.79
+    "mark": 39188.23,
+    "unrealized": 1968.82
   },
   "openByCategory": {
     "geopolitics": {
       "n": 55,
       "cost": 35434.03,
-      "mark": 36083.01,
-      "unrealized": 648.98
+      "mark": 36350.44,
+      "unrealized": 916.41
     },
     "politics": {
       "n": 4,
       "cost": 1125.59,
-      "mark": 1008.58,
-      "unrealized": -117.02
+      "mark": 1008.83,
+      "unrealized": -116.77
     },
     "sports": {
       "n": 1,
       "cost": 659.78,
-      "mark": 1836.62,
-      "unrealized": 1176.84
+      "mark": 1828.96,
+      "unrealized": 1169.18
     }
   },
   "openCategories": {
