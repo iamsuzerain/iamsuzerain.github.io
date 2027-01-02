@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:05:07Z",
+  "generatedAt": "2027-01-02T06:01:37Z",
   "wallets": [
     "0xcbab47f889ffffbb603f600a5feeb0eca0cc9a8a",
     "0xfaf680c17a9cca24ff0773ae2d9f7db49c02cc47"
@@ -45,26 +45,26 @@
   },
   "headline": {
     "settlement": {
-      "n": 942,
-      "wins": 859,
+      "n": 947,
+      "wins": 864,
       "pushes": 0,
-      "hitRate": 0.9119,
-      "volume": 5547635.54,
-      "realizedPnl": 156849.83,
-      "roi": 0.0283,
-      "brier": 0.0457,
-      "avgImplied": 0.8876,
-      "edge": 0.0242,
+      "hitRate": 0.9124,
+      "volume": 5614483.15,
+      "realizedPnl": 157359.98,
+      "roi": 0.028,
+      "brier": 0.0455,
+      "avgImplied": 0.8881,
+      "edge": 0.0243,
       "calibrationError": 0.03
     },
     "exit": {
-      "n": 365,
+      "n": 366,
       "wins": 230,
       "pushes": 10,
-      "hitRate": 0.6479,
-      "volume": 2030505.86,
-      "realizedPnl": -83106.58,
-      "roi": -0.0409
+      "hitRate": 0.6461,
+      "volume": 2032163.13,
+      "realizedPnl": -83219.43,
+      "roi": -0.041
     }
   },
   "buckets": {
@@ -207,47 +207,47 @@
       {
         "lo": 0.9,
         "hi": 0.95,
-        "n": 178,
-        "wins": 171,
+        "n": 179,
+        "wins": 172,
         "pushes": 0,
-        "winRate": 0.9607,
-        "avgImplied": 0.9274,
-        "volume": 856567.0,
-        "realizedPnl": 22633.09,
-        "grossPnl": 99037.99,
+        "winRate": 0.9609,
+        "avgImplied": 0.9273,
+        "volume": 856784.71,
+        "realizedPnl": 22654.62,
+        "grossPnl": 99059.52,
         "winRateByVolume": 0.9554,
-        "wilsonLo": 0.9211,
-        "wilsonHi": 0.9808
+        "wilsonLo": 0.9215,
+        "wilsonHi": 0.9809
       },
       {
         "lo": 0.95,
         "hi": 0.99,
-        "n": 307,
-        "wins": 305,
+        "n": 309,
+        "wins": 307,
         "pushes": 0,
         "winRate": 0.9935,
         "avgImplied": 0.9715,
-        "volume": 2468706.31,
-        "realizedPnl": 65712.5,
-        "grossPnl": 68087.66,
+        "volume": 2473408.65,
+        "realizedPnl": 65855.29,
+        "grossPnl": 68230.45,
         "winRateByVolume": 0.9995,
-        "wilsonLo": 0.9766,
+        "wilsonLo": 0.9767,
         "wilsonHi": 0.9982
       },
       {
         "lo": 0.99,
         "hi": 1.0,
-        "n": 235,
-        "wins": 234,
+        "n": 237,
+        "wins": 236,
         "pushes": 0,
-        "winRate": 0.9957,
+        "winRate": 0.9958,
         "avgImplied": 0.995,
-        "volume": 1668208.99,
-        "realizedPnl": 9469.17,
-        "grossPnl": 9751.75,
+        "volume": 1730136.55,
+        "realizedPnl": 9815.0,
+        "grossPnl": 10097.58,
         "winRateByVolume": 0.9999,
-        "wilsonLo": 0.9763,
-        "wilsonHi": 0.9992
+        "wilsonLo": 0.9765,
+        "wilsonHi": 0.9993
       }
     ],
     "exit": [
@@ -419,41 +419,41 @@
       {
         "lo": 0.99,
         "hi": 1.0,
-        "n": 19,
+        "n": 20,
         "wins": 7,
         "pushes": 2,
-        "winRate": 0.4118,
+        "winRate": 0.3889,
         "avgImplied": 0.994,
-        "volume": 172860.92,
-        "realizedPnl": -43723.3,
-        "grossPnl": 43964.72,
-        "winRateByVolume": 0.2074,
-        "wilsonLo": 0.2161,
-        "wilsonHi": 0.6399
+        "volume": 174518.19,
+        "realizedPnl": -43836.15,
+        "grossPnl": 44077.57,
+        "winRateByVolume": 0.2055,
+        "wilsonLo": 0.203,
+        "wilsonHi": 0.6138
       }
     ]
   },
   "byCategory": {
     "commodities": {
       "combined": {
-        "n": 152,
-        "volume": 982608.17,
-        "realizedPnl": -89966.37,
-        "roi": -0.0916,
-        "hitRate": 0.8487,
-        "avgImplied": 0.8981,
-        "edge": -0.0495,
-        "top1Share": 0.4831
+        "n": 155,
+        "volume": 987528.22,
+        "realizedPnl": -89802.05,
+        "roi": -0.0909,
+        "hitRate": 0.8516,
+        "avgImplied": 0.8991,
+        "edge": -0.0475,
+        "top1Share": 0.4827
       },
       "settlement": {
-        "n": 102,
-        "volume": 675228.07,
-        "realizedPnl": -82381.64,
-        "roi": -0.122,
-        "hitRate": 0.9412,
-        "avgImplied": 0.936,
-        "edge": 0.0052,
-        "top1Share": 0.6077
+        "n": 105,
+        "volume": 680148.12,
+        "realizedPnl": -82217.32,
+        "roi": -0.1209,
+        "hitRate": 0.9429,
+        "avgImplied": 0.9363,
+        "edge": 0.0065,
+        "top1Share": 0.6069
       },
       "exit": {
         "n": 50,
@@ -682,34 +682,34 @@
     },
     "sports": {
       "combined": {
-        "n": 416,
-        "volume": 1310573.45,
-        "realizedPnl": 1300.35,
-        "roi": 0.001,
-        "hitRate": 0.8241,
-        "avgImplied": 0.8285,
-        "edge": -0.0044,
-        "top1Share": 0.1022
+        "n": 419,
+        "volume": 1374158.28,
+        "realizedPnl": 1533.33,
+        "roi": 0.0011,
+        "hitRate": 0.823,
+        "avgImplied": 0.8297,
+        "edge": -0.0067,
+        "top1Share": 0.1016
       },
       "settlement": {
-        "n": 348,
-        "volume": 1096569.72,
-        "realizedPnl": 17236.24,
-        "roi": 0.0157,
-        "hitRate": 0.8793,
-        "avgImplied": 0.8484,
-        "edge": 0.031,
-        "top1Share": 0.0515
+        "n": 350,
+        "volume": 1158497.28,
+        "realizedPnl": 17582.07,
+        "roi": 0.0152,
+        "hitRate": 0.88,
+        "avgImplied": 0.8492,
+        "edge": 0.0308,
+        "top1Share": 0.0511
       },
       "exit": {
-        "n": 68,
-        "volume": 214003.73,
-        "realizedPnl": -15935.89,
-        "roi": -0.0745,
-        "hitRate": 0.5373,
-        "avgImplied": 0.727,
-        "edge": -0.1896,
-        "top1Share": 0.2109
+        "n": 69,
+        "volume": 215661.0,
+        "realizedPnl": -16048.74,
+        "roi": -0.0744,
+        "hitRate": 0.5294,
+        "avgImplied": 0.7308,
+        "edge": -0.2014,
+        "top1Share": 0.2103
       }
     },
     "tech": {
@@ -746,35 +746,29 @@
     }
   },
   "openBook": {
-    "n": 63,
-    "cost": 42138.69,
-    "mark": 43718.09,
-    "unrealized": 1579.4
+    "n": 60,
+    "cost": 37219.41,
+    "mark": 38928.2,
+    "unrealized": 1708.79
   },
   "openByCategory": {
-    "commodities": {
-      "n": 3,
-      "cost": 4919.28,
-      "mark": 5081.83,
-      "unrealized": 162.55
-    },
     "geopolitics": {
       "n": 55,
       "cost": 35434.03,
-      "mark": 35914.63,
-      "unrealized": 480.6
+      "mark": 36083.01,
+      "unrealized": 648.98
     },
     "politics": {
       "n": 4,
       "cost": 1125.59,
-      "mark": 877.35,
-      "unrealized": -248.24
+      "mark": 1008.58,
+      "unrealized": -117.02
     },
     "sports": {
       "n": 1,
       "cost": 659.78,
-      "mark": 1844.28,
-      "unrealized": 1184.49
+      "mark": 1836.62,
+      "unrealized": 1176.84
     }
   },
   "openCategories": {
@@ -805,13 +799,11 @@
     "0x5fa99b99649ea2468300c6ba3a57f5889afb65ec17b753cfefef2a653c0c2907": "geopolitics",
     "0x6189539ff1b08bc4052607d89921663ca0de0f0cd70b79c9993d7f9f3211ec3e": "geopolitics",
     "0x637a2423461f5b531fef314e1e14982b80819de217e32f4f96653caa8af2c47a": "geopolitics",
-    "0x69f5fada6e9083e7e2e4065d16454019a018aa7db8f0461c5695b842d3d29ab5": "commodities",
     "0x6ad63235931f80951a48f2338956dea7bb70c97f99a7bd03f5f501d6e4673842": "geopolitics",
     "0x6ccebbc57547f8b777aa4ef70a452bb5034055d183131a9b6db47fd8d0777921": "geopolitics",
     "0x6ea9c59bb08605e9cccc61e81179ebf9c143cd53118be37255f902ebcf0fde79": "sports",
     "0x6f3546127b44a48b3e4093f10b3330997fab86da2da4c74b9655635d4afb075f": "geopolitics",
     "0x754ab4247c590606f2b2655da7f3e327ea3cf723089844687709d094a61fe920": "geopolitics",
-    "0x75546dcfa25f2cdd0edb5730ed2dc6f4b03940c2b1cb27eaefba47bfe434345d": "commodities",
     "0x7ad403c3508f8e3912940fd1a913f227591145ca0614074208e0b962d5fcc422": "politics",
     "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa": "geopolitics",
     "0x8c1faa77d8ded9f94ffef7fe6326421a9890efd769ddcfd17808985c4a4ba93a": "geopolitics",
@@ -830,7 +822,6 @@
     "0xc9763b782d68da2d9adfccfe232a90599edea130dd45f00f67b615a164393293": "geopolitics",
     "0xca3f48e98cf593bd114bdfa95cc5209a7c67387e46c024a5b525cb9568bcd855": "geopolitics",
     "0xcb6397a53e4145bc422a9b8592573494e8ec431fc1aef16c025f4f5f0a487b5c": "geopolitics",
-    "0xcc54954303106a78a8c6abdea3f16bae3a271a4b2f7ac8fae2cc3337b3fbe203": "commodities",
     "0xcd050c1af02067e33e03861ff6f67c1c85def8bf4bd196256e6d2b178509533b": "geopolitics",
     "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56": "geopolitics",
     "0xd148a6a0d76e42bf1c131ba8760db35fa2601a2f7435a983e4b5f747d29c807d": "geopolitics",
@@ -854,7 +845,7 @@
       "unattributed": 0
     },
     "cashCheck": {
-      "events": 683,
+      "events": 686,
       "offBy": 6,
       "netGap": -10604.95
     },
@@ -2180,14 +2171,20 @@
     ["geopolitics","2026-12-31","s",195.28,135.71,1,0.59,"Israel x Iran ceasefire continues through December 31?","Yes","Israel x Iran ceasefire continues through...?"],
     ["sports","2026-12-31","e",97.64,174.05,1,0.3486,"Will the Los Angeles Rams make the 2027 NFL Playoffs?","No","Pro Football: Team to Make Postseason"],
     ["sports","2026-12-31","s",10197.19,227.63,1,0.9782,"Miami (FL) vs. Utah","Utah",null],
+    ["commodities","2027-01-01","s",4319.65,125.48,1,0.9718,"Will Gold (GC) dip to (LOW) $3,500 by end of December?","No","What will Gold (GC) hit__ by end of December?"],
+    ["commodities","2027-01-01","s",382.69,17.31,1,0.9567,"Will Gold (GC) hit (HIGH) $5,000 by end of December?","No","What will Gold (GC) hit__ by end of December?"],
+    ["commodities","2027-01-01","s",217.71,21.53,1,0.91,"Will Gold (GC) hit (HIGH) $6,000 by end of December?","No","What will Gold (GC) hit__ by end of December?"],
     ["culture","2027-01-01","s",2300.0,200.0,1,0.92,"Rockstar releases PC version of GTA VI by December 31, 2026?","No","Rockstar releases PC version of GTA VI by...?"],
     ["geopolitics","2027-01-01","s",2323.42,358.67,1,0.8663,"Will the U.S. invade Iran before 2027?","No",null],
     ["geopolitics","2027-01-01","s",17365.78,69.74,1,0.996,"Iran leadership change by December 31, 2026?","No","Iran leadership change by...?"],
     ["geopolitics","2027-01-01","s",25000.0,201.61,1,0.992,"Cuban regime falls by December 31, 2026?","No","Cuban regime falls by...?"],
     ["politics","2027-01-01","s",550.0,-550.0,0,0.55,"Kash Patel out by December 31?","Yes","Kash Patel out by...?"],
+    ["sports","2027-01-01","e",1657.27,-112.85,0,0.9945,"Iowa vs. Notre Dame","Notre Dame",null],
+    ["sports","2027-01-01","s",61233.08,340.93,1,0.9945,"Iowa vs. Notre Dame","Notre Dame",null],
     ["sports","2027-01-01","s",80.0,-80.0,0,0.16,"Ravens vs. Bengals","Ravens",null],
     ["sports","2027-01-01","s",49.53,2.01,1,0.961,"Ravens vs. Bengals: O/U 24.5","Over","Ravens vs. Bengals"],
     ["sports","2027-01-01","s",392.27,104.28,1,0.79,"Gianni Infantino out as FIFA President by December 31?","No",null],
-    ["tech","2027-01-01","s",415.24,56.62,1,0.88,"Will Jensen Huang join SpaceX by December 31, 2026?","No","Will Jensen Huang join SpaceX by...?"]
+    ["tech","2027-01-01","s",415.24,56.62,1,0.88,"Will Jensen Huang join SpaceX by December 31, 2026?","No","Will Jensen Huang join SpaceX by...?"],
+    ["sports","2027-01-02","s",694.48,4.9,1,0.993,"BYU vs. Georgia","Georgia",null]
   ]
 }
